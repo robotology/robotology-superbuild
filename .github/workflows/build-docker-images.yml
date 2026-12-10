@@ -15,20 +15,19 @@ jobs:
           run: echo "VERSION=$(echo $GITHUB_REF | cut -d / -f 3)" >> $GITHUB_OUTPUT
 
         - name: Get Token
-          id: get_workflow_token
-          uses: tibdex/github-app-token@v2
+          id: get-workflow-token
+          uses: actions/create-github-app-token@v3
           with:
-            private_key: ${{ secrets.ICUB_TECH_IIT_APP_KEY }}
-            app_id: ${{ secrets.ICUB_TECH_IIT_APP_ID }}
-            installation_retrieval_mode: repository
-            installation_retrieval_payload: icub-tech-iit/code
+            private-key: ${{ secrets.ICUB_TECH_IIT_APP_KEY }}
+            client-id: ${{ secrets.ICUB_TECH_IIT_APP_ID }}
+            owner: mesh-iit
+            repository: docker-deployment-images
+            permission-contents: write
 
-        - name: Repository Dispatch
+        - name: Dispatch Docker image release
           uses: peter-evans/repository-dispatch@v4
-          env:
-            GITHUB_APPS_TOKEN: ${{ steps.get_workflow_token.outputs.token }}
           with:
-            token: ${{ env.GITHUB_APPS_TOKEN }}
-            repository: icub-tech-iit/docker-deployment-images
+            token: ${{ steps.get-workflow-token.outputs.token }}
+            repository: mesh-iit/docker-deployment-images
             event-type: release_trigger
-            client-payload: '{"version": "${{ steps.get_version.outputs.VERSION }}"}'
+            client-payload: '{"version": ${{ toJSON(github.event.release.tag_name) }}}'
