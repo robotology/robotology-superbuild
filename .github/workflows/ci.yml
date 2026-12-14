@@ -87,7 +87,7 @@ jobs:
       shell: bash
       run: |
         curl -L -O https://github.com/robotology/robotology-vcpkg-ports/releases/download/storage/msdk_R2020a_mexw64.zip
-        unzip msdk_R2020a_mexw64.zip
+        powershell.exe -NoProfile -NonInteractive -Command "Expand-Archive -LiteralPath 'msdk_R2020a_mexw64.zip' -DestinationPath '.' -ErrorAction Stop"
         rm msdk_R2020a_mexw64.zip
         echo "GHA_Matlab_ROOT_DIR=${GITHUB_WORKSPACE}/msdk_R2020a_mexw64" >> $GITHUB_ENV
         echo "GHA_Matlab_MEX_EXTENSION=mexw64" >> $GITHUB_ENV
