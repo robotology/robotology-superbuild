@@ -215,6 +215,15 @@ jobs:
         chmod +x ./.ci/install_debian.sh
         bash ./.ci/install_debian.sh
 
+    - name: Set up Python build environment [Ubuntu 22.04]
+      if: matrix.docker_image == 'ubuntu:22.04'
+      run: |
+        # Jammy's system pip can load system packages during an isolated build.
+        python3 -m venv --system-site-packages "$RUNNER_TEMP/robotology-venv"
+        "$RUNNER_TEMP/robotology-venv/bin/python" -m pip install --upgrade 'pip>=24'
+        echo "VIRTUAL_ENV=$RUNNER_TEMP/robotology-venv" >> "$GITHUB_ENV"
+        echo "$RUNNER_TEMP/robotology-venv/bin" >> "$GITHUB_PATH"
+
     - name: Configure [Docker]
       run: |
         mkdir -p build
@@ -316,6 +325,15 @@ jobs:
         cd $ROBOTOLOGY_SUPERBUILD_SOURCE_DIR
         chmod +x ./.ci/install_debian.sh
         sudo bash ./.ci/install_debian.sh
+
+    - name: Set up Python build environment [Ubuntu 22.04]
+      if: matrix.os == 'ubuntu-22.04'
+      run: |
+        # Jammy's system pip can load system packages during an isolated build.
+        python3 -m venv --system-site-packages "$RUNNER_TEMP/robotology-venv"
+        "$RUNNER_TEMP/robotology-venv/bin/python" -m pip install --upgrade 'pip>=24'
+        echo "VIRTUAL_ENV=$RUNNER_TEMP/robotology-venv" >> "$GITHUB_ENV"
+        echo "$RUNNER_TEMP/robotology-venv/bin" >> "$GITHUB_PATH"
 
     - name: Dependencies [Windows]
       if: contains(matrix.os, 'windows')

@@ -23,6 +23,10 @@ dist_version="$(lsb_release -c | cut -d: -f2 | sed s/'^\t'//)"
 echo "lsb_dist: ${lsb_dist}"
 echo "dist_version: ${dist_version}"
 
+if [[ "$dist_version" == "jammy" ]]; then
+    apt-get install -y python3-venv
+fi
+
 # Octave
 if [[ ("focal" == "$dist_version" || "buster" == "$dist_version" || "bullseye" == "$dist_version") ]]; then
     apt-get install -y liboctave-dev
