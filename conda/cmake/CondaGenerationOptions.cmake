@@ -34,7 +34,14 @@ set(bipedal-locomotion-framework_CONDA_RUN_CONSTRAINTS
 set(bipedal-locomotion-framework_CONDA_RUN_EXPORTS_EXACT ON)
 
 if(ROBOTOLOGY_ENABLE_DYNAMICS_FULL_DEPS)
-  list(APPEND bipedal-locomotion-framework_CONDA_DEPENDENCIES qhull onnxruntime-cpp)
+  list(APPEND bipedal-locomotion-framework_CONDA_DEPENDENCIES qhull)
+  if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND ROBOTOLOGY_USES_PCL_AND_VTK)
+    # ONNX Runtime 1.32 requires an Abseil ABI incompatible with the OpenCV
+    # builds that resolve alongside the Eigen 3-compatible PCL and VTK builds.
+    list(APPEND bipedal-locomotion-framework_CONDA_DEPENDENCIES "onnxruntime-cpp 1.31.1.*")
+  else()
+    list(APPEND bipedal-locomotion-framework_CONDA_DEPENDENCIES onnxruntime-cpp)
+  endif()
 endif()
 
 if(ROBOTOLOGY_USES_PCL_AND_VTK)
