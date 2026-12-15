@@ -9,6 +9,7 @@ find_or_build_package(iDynTree QUIET)
 
 rob_sup_pure_python_ycm_ep_helper(robot-log-visualizer
                                   REPOSITORY gbionics/robot-log-visualizer.git
+                                  BUILD_ISOLATION
                                   DEPENDS meshcat-python
                                           pyqtconsole
                                           iDynTree
