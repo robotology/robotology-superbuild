@@ -87,7 +87,7 @@ jobs:
       shell: bash
       run: |
         curl -L -O https://github.com/robotology/robotology-vcpkg-ports/releases/download/storage/msdk_R2020a_mexw64.zip
-        unzip msdk_R2020a_mexw64.zip
+        powershell.exe -NoProfile -NonInteractive -Command "Expand-Archive -LiteralPath 'msdk_R2020a_mexw64.zip' -DestinationPath '.' -ErrorAction Stop"
         rm msdk_R2020a_mexw64.zip
         echo "GHA_Matlab_ROOT_DIR=${GITHUB_WORKSPACE}/msdk_R2020a_mexw64" >> $GITHUB_ENV
         echo "GHA_Matlab_MEX_EXTENSION=mexw64" >> $GITHUB_ENV
@@ -95,8 +95,9 @@ jobs:
     - name: Dependencies [Conda]
       shell: bash -l {0}
       run: |
-        # Dependencies
-        conda install pip av ace asio assimp libboost-devel cli11 "eigen<=3.4.0" gz-sim8 glew glfw graphviz gsl "ipopt>=3.13.0" irrlicht libjpeg-turbo libmatio libode libxml2 nlohmann_json qhull "pcl>=1.11.1" vtk "libopencv>4.10.0,<5.0.0" opencv portaudio qt-main sdl sdl2 sqlite tinyxml spdlog soxr cmake cxx-compiler make ninja pkg-config tomlplusplus libzlib ffmpeg onnxruntime-cpp "qt6-main>=6.7.2" catch2 gtest python numpy "swig=4.4.1" pybind11 qtpy pyqt pyqtgraph pyqtwebengine h5py tornado u-msgpack-python pyzmq ipython gst-plugins-good gst-plugins-bad gst-libav pyyaml
+        # Default and Unstable use the visualizer's Qt 6 backend. Keep the Qt 5 packages for LatestReleases.
+        conda install pip av ace asio assimp libboost-devel cli11 "eigen<=3.4.0" gz-sim8 glew glfw graphviz gsl "ipopt>=3.13.0" irrlicht libjpeg-turbo libmatio libode libxml2 nlohmann_json qhull "pcl>=1.11.1" vtk "libopencv>4.10.0,<5.0.0" opencv portaudio qt-main sdl sdl2 sqlite tinyxml spdlog soxr cmake cxx-compiler make ninja pkg-config tomlplusplus libzlib ffmpeg onnxruntime-cpp "qt6-main>=6.7.2" catch2 gtest python numpy "swig=4.4.1" pybind11 qtpy pyqt pyqtgraph pyqtwebengine h5py tornado u-msgpack-python pyzmq ipython gst-plugins-good gst-plugins-bad gst-libav pyyaml \
+          "pyside6>=6.10,<7" "qt6-webengine>=6.10,<7"
 
     # Additional dependencies useful only on Linux
     - name: Dependencies [Conda/Linux]
@@ -214,6 +215,15 @@ jobs:
         chmod +x ./.ci/install_debian.sh
         bash ./.ci/install_debian.sh
 
+    - name: Set up Python build environment [Ubuntu 22.04]
+      if: matrix.docker_image == 'ubuntu:22.04'
+      run: |
+        # Jammy's system pip can load system packages during an isolated build.
+        python3 -m venv --system-site-packages "$RUNNER_TEMP/robotology-venv"
+        "$RUNNER_TEMP/robotology-venv/bin/python" -m pip install --upgrade 'pip>=24'
+        echo "VIRTUAL_ENV=$RUNNER_TEMP/robotology-venv" >> "$GITHUB_ENV"
+        echo "$RUNNER_TEMP/robotology-venv/bin" >> "$GITHUB_PATH"
+
     - name: Configure [Docker]
       run: |
         mkdir -p build
@@ -315,6 +325,15 @@ jobs:
         cd $ROBOTOLOGY_SUPERBUILD_SOURCE_DIR
         chmod +x ./.ci/install_debian.sh
         sudo bash ./.ci/install_debian.sh
+
+    - name: Set up Python build environment [Ubuntu 22.04]
+      if: matrix.os == 'ubuntu-22.04'
+      run: |
+        # Jammy's system pip can load system packages during an isolated build.
+        python3 -m venv --system-site-packages "$RUNNER_TEMP/robotology-venv"
+        "$RUNNER_TEMP/robotology-venv/bin/python" -m pip install --upgrade 'pip>=24'
+        echo "VIRTUAL_ENV=$RUNNER_TEMP/robotology-venv" >> "$GITHUB_ENV"
+        echo "$RUNNER_TEMP/robotology-venv/bin" >> "$GITHUB_PATH"
 
     - name: Dependencies [Windows]
       if: contains(matrix.os, 'windows')

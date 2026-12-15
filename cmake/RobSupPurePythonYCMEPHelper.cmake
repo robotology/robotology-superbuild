@@ -8,6 +8,7 @@ A wrapper for ycm_ep_helper for pure Python projects in the robotology-superbuol
    [COMPONENT <component>] (default = "external")
    [FOLDER <folder> (default = "<component>")
    [PYTHON_PACKAGE_NAME <python_package_name>] (default = "<name>")
+   [BUILD_ISOLATION] (install the project's build requirements in a temporary environment)
    [REPOSITORY <repo>]
   #--Git and Hg only arguments-----------
    [TAG <tag>]
@@ -27,7 +28,7 @@ function(ROB_SUP_PURE_PYTHON_YCM_EP_HELPER _name)
   find_package(Python3 COMPONENTS Interpreter REQUIRED)
 
   # Check arguments
-  set(_options)
+  set(_options BUILD_ISOLATION)
   set(_oneValueArgs COMPONENT
                     FOLDER
                     REPOSITORY
@@ -39,6 +40,12 @@ function(ROB_SUP_PURE_PYTHON_YCM_EP_HELPER _name)
 
   if(NOT _PYH_${_name}_PYTHON_PACKAGE_NAME)
     set(_PYH_${_name}_PYTHON_PACKAGE_NAME ${_name})
+  endif()
+
+  if(_PYH_${_name}_BUILD_ISOLATION)
+    set(_build_isolation_option "")
+  else()
+    set(_build_isolation_option --no-build-isolation)
   endif()
 
   # We pass --break-system-packages as it is required by Python 3.12 when operating outside a virtual env,
@@ -66,5 +73,5 @@ function(ROB_SUP_PURE_PYTHON_YCM_EP_HELPER _name)
                          # See https://github.com/robotology/robotology-superbuild/issues/1118
                          # To avoid the complexity of handling two commands, we just use the build step to uninstall any existing package
                          BUILD_COMMAND ${CMAKE_COMMAND} -E env PYTHONPATH=${YCM_EP_INSTALL_DIR}/${ROBOTOLOGY_SUPERBUILD_PYTHON_INSTALL_DIR} pip uninstall ${BREAK_SYSTEM_PACKAGES_OPTION} -y ${_PYH_${_name}_PYTHON_PACKAGE_NAME}
-                         INSTALL_COMMAND ${Python3_EXECUTABLE} -m pip install --upgrade --no-deps --no-build-isolation --target=${YCM_EP_INSTALL_DIR}/${ROBOTOLOGY_SUPERBUILD_PYTHON_INSTALL_DIR} -VV <SOURCE_DIR>)
+                         INSTALL_COMMAND ${Python3_EXECUTABLE} -m pip install --upgrade --no-deps ${_build_isolation_option} --target=${YCM_EP_INSTALL_DIR}/${ROBOTOLOGY_SUPERBUILD_PYTHON_INSTALL_DIR} -vv <SOURCE_DIR>)
 endfunction()
