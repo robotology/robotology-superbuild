@@ -95,8 +95,9 @@ jobs:
     - name: Dependencies [Conda]
       shell: bash -l {0}
       run: |
-        # Dependencies
-        conda install pip av ace asio assimp libboost-devel cli11 "eigen<=3.4.0" gz-sim8 glew glfw graphviz gsl "ipopt>=3.13.0" irrlicht libjpeg-turbo libmatio libode libxml2 nlohmann_json qhull "pcl>=1.11.1" vtk "libopencv>4.10.0,<5.0.0" opencv portaudio qt-main sdl sdl2 sqlite tinyxml spdlog soxr cmake cxx-compiler make ninja pkg-config tomlplusplus libzlib ffmpeg onnxruntime-cpp "qt6-main>=6.7.2" catch2 gtest python numpy "swig=4.4.1" pybind11 qtpy pyqt pyqtgraph pyqtwebengine h5py tornado u-msgpack-python pyzmq ipython gst-plugins-good gst-plugins-bad gst-libav pyyaml
+        # Default and Unstable use the visualizer's Qt 6 backend. Keep the Qt 5 packages for LatestReleases.
+        conda install pip av ace asio assimp libboost-devel cli11 "eigen<=3.4.0" gz-sim8 glew glfw graphviz gsl "ipopt>=3.13.0" irrlicht libjpeg-turbo libmatio libode libxml2 nlohmann_json qhull "pcl>=1.11.1" vtk "libopencv>4.10.0,<5.0.0" opencv portaudio qt-main sdl sdl2 sqlite tinyxml spdlog soxr cmake cxx-compiler make ninja pkg-config tomlplusplus libzlib ffmpeg onnxruntime-cpp "qt6-main>=6.7.2" catch2 gtest python numpy "swig=4.4.1" pybind11 qtpy pyqt pyqtgraph pyqtwebengine h5py tornado u-msgpack-python pyzmq ipython gst-plugins-good gst-plugins-bad gst-libav pyyaml \
+          "pyside6>=6.10,<7" "qt6-webengine>=6.10,<7"
 
     # Additional dependencies useful only on Linux
     - name: Dependencies [Conda/Linux]
