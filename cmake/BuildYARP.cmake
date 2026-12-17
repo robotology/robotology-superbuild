@@ -53,6 +53,14 @@ if(LSB_RELEASE_CODENAME STREQUAL "noble" AND NOT ROBOTOLOGY_CONFIGURING_UNDER_CO
   list(APPEND YARP_OPTIONAL_CMAKE_ARGS "-DYARP_USE_Lua=OFF")
 endif()
 
+# YARP 3.12.3 predates OpenCV 5. Keep the 3.12 ABI used by Stable and LatestRelease.
+set(YARP_OPENCV_PATCH_COMMAND "")
+if(YARP_TAG STREQUAL "v3.12.3" AND NOT ROBOTOLOGY_GENERATE_CONDA_RECIPES)
+  set(YARP_OPENCV_PATCH_COMMAND PATCH_COMMAND "${CMAKE_COMMAND}"
+      "-DYARP_SOURCE_DIR=<SOURCE_DIR>"
+      -P "${CMAKE_CURRENT_LIST_DIR}/patches/ApplyYarpOpenCV5.cmake")
+endif()
+
 ycm_ep_helper(YARP TYPE GIT
                    STYLE GITHUB
                    REPOSITORY robotology/yarp.git
@@ -61,6 +69,7 @@ ycm_ep_helper(YARP TYPE GIT
                    FOLDER src
                    DEPENDS YCM
                            ${YARP_OPTIONAL_DEPS}
+                   ${YARP_OPENCV_PATCH_COMMAND}
                    CMAKE_ARGS -DYARP_COMPILE_GUIS:BOOL=ON
                               -DYARP_USE_SYSTEM_SQLite:BOOL=ON
                               -DYARP_COMPILE_libYARP_math:BOOL=ON

@@ -1,2 +1,5 @@
 # GitHub syntax highlighting
 pixi.lock linguist-language=YAML linguist-generated=true
+
+# Preserve the patch syntax when Git checks out the superbuild with CRLF.
+cmake/patches/yarp-3.12.3-opencv5.patch text eol=lf
