@@ -138,7 +138,7 @@ repositories:
   icub-basic-demos:
     type: git
     url: https://github.com/robotology/icub-basic-demos.git
-    version: v1.28.0
+    version: v1.29.0
   funny-things:
     type: git
     url: https://github.com/robotology/funny-things.git
