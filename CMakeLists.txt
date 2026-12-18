@@ -62,6 +62,10 @@ include(YCMBootstrapFetch)
 include(FindOrBuildPackage)
 include(YCMEPHelper)
 
+if(OpenCV_DIR)
+  list(APPEND _YCM_EP_CMAKE_CACHE_ARGS "-DOpenCV_DIR:PATH=${OpenCV_DIR}")
+endif()
+
 # Include the logic of which packages should be built
 # depending on which profiles are enabled
 include(RobotologySuperbuildLogic)

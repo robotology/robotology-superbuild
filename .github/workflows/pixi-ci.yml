@@ -63,8 +63,6 @@ jobs:
         # needs to be called before calling pixi run build-all, so
         # we explicitly call pixi run configure-all
         pixi run -e default configure-all
-        # Workaround for build-ros2 builds
-        pixi run -e ros2 configure-ros2
 
     - name: Build
       shell: bash

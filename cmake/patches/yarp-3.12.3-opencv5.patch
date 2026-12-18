@@ -1,0 +1,384 @@
+diff --git a/cmake/YarpFindDependencies.cmake b/cmake/YarpFindDependencies.cmake
+index 3f53249aa..898721b29 100644
+--- a/cmake/YarpFindDependencies.cmake
++++ b/cmake/YarpFindDependencies.cmake
+@@ -323,14 +323,11 @@ set(SWIG_REQUIRED_VERSION 4)
+ find_package(SWIG ${SWIG_REQUIRED_VERSION} QUIET)
+ checkandset_dependency(SWIG)
+
+-# Both OpenCV 3 and 4 are supported
+-#
+-# WARNING OpenCV 3 must be searched before OpenCV 4, otherwise the build will
+-#         fail with OpenCV3. The opposite does not seem to happen.
++# Honor OpenCV_DIR even when another major version is installed.
+ set(OpenCV_REQUIRED_VERSION 3)
+-find_package(OpenCV ${OpenCV_REQUIRED_VERSION} QUIET)
+-if(NOT OpenCV_FOUND)
+-  find_package(OpenCV 4 QUIET)
++find_package(OpenCV QUIET)
++if(OpenCV_FOUND AND OpenCV_VERSION VERSION_LESS OpenCV_REQUIRED_VERSION)
++  set(OpenCV_FOUND FALSE)
+ endif()
+ checkandset_dependency(OpenCV)
+
+diff --git a/src/commands/yarpdatadumper/main.cpp b/src/commands/yarpdatadumper/main.cpp
+index 24bd8d571..078003d3c 100644
+--- a/src/commands/yarpdatadumper/main.cpp
++++ b/src/commands/yarpdatadumper/main.cpp
+@@ -26,7 +26,6 @@
+ #ifdef ADD_VIDEO
+ #    include <opencv2/opencv.hpp>
+ #    include <yarp/cv/Cv.h>
+-#    include <opencv2/core/core_c.h>
+ #    include <opencv2/videoio.hpp>
+ #endif // ADD_VIDEO
+
+@@ -522,7 +521,7 @@ public:
+                 fps=(dt<=0.0)?25:int(double(sz-1)/dt);
+
+                 videoWriter.open(videoFile.c_str(),cv::VideoWriter::fourcc('H','F','Y','U'),
+-                                 fps,cvSize(frameW,frameH),true);
++                                 fps,cv::Size(frameW,frameH),true);
+
+                 doImgParamsExtraction=false;
+                 doSaveFrame=true;
+diff --git a/src/devices/usbCamera/linux/V4L_camera.cpp b/src/devices/usbCamera/linux/V4L_camera.cpp
+index cf53fb733..b430ab023 100644
+--- a/src/devices/usbCamera/linux/V4L_camera.cpp
++++ b/src/devices/usbCamera/linux/V4L_camera.cpp
+@@ -16,7 +16,6 @@
+ #include <ctime>
+ #include <opencv2/core/core.hpp>
+ #include <opencv2/imgproc/imgproc.hpp>
+-#include <opencv2/core/core_c.h>
+
+ using namespace yarp::os;
+ using namespace yarp::dev;
+@@ -1258,16 +1257,16 @@ void V4L_camera::imageProcess()
+         if (!param.dual) {
+             cv::Mat img(cv::Size(param.dst_fmt.fmt.pix.width, param.dst_fmt.fmt.pix.height), CV_8UC3, param.dst_image_rgb);
+             cv::Rect crop(param.resizeOffset_x, param.resizeOffset_y, param.resizeWidth, param.resizeHeight);
+-            cv::resize(img(crop), param.outMat, cvSize(param.user_width, param.user_height), 0, 0, cv::INTER_CUBIC);
++            cv::resize(img(crop), param.outMat, cv::Size(param.user_width, param.user_height), 0, 0, cv::INTER_CUBIC);
+         } else {
+             // Load whole image in a cv::Mat
+             cv::Mat img(cv::Size(param.dst_fmt.fmt.pix.width, param.dst_fmt.fmt.pix.height), CV_8UC3, param.dst_image_rgb);
+             cv::Mat img_right;
+             cv::Rect crop(param.resizeOffset_x, param.resizeOffset_y, param.resizeWidth, param.resizeHeight);
+
+-            cv::resize(img(crop), param.outMat, cvSize(param.user_width / 2, param.user_height), 0, 0, cv::INTER_CUBIC);
++            cv::resize(img(crop), param.outMat, cv::Size(param.user_width / 2, param.user_height), 0, 0, cv::INTER_CUBIC);
+             cv::Rect crop2(param.resizeWidth + param.resizeOffset_x * 2, param.resizeOffset_y, param.resizeWidth, param.resizeHeight);
+-            cv::resize(img(crop2), img_right, cvSize(param.user_width / 2, param.user_height), 0, 0, cv::INTER_CUBIC);
++            cv::resize(img(crop2), img_right, cv::Size(param.user_width / 2, param.user_height), 0, 0, cv::INTER_CUBIC);
+             cv::hconcat(param.outMat, img_right, param.outMat);
+         }
+         if (param.flip) {
+diff --git a/src/guis/yarplaserscannergui/main.cpp b/src/guis/yarplaserscannergui/main.cpp
+index 39266c2aa..89e51de84 100644
+--- a/src/guis/yarplaserscannergui/main.cpp
++++ b/src/guis/yarplaserscannergui/main.cpp
+@@ -15,8 +15,8 @@
+ #include <cmath>
+ #include <opencv2/opencv.hpp>
+ #include <opencv2/core/version.hpp>
+-#include <opencv2/highgui/highgui_c.h>
+ #include <opencv2/highgui.hpp>
++#include <opencv2/imgproc.hpp>
+ #include <vector>
+
+ #include <yarp/dev/Drivers.h>
+@@ -39,12 +39,12 @@ using namespace yarp::sig;
+ #define DEG2RAD M_PI/180.0
+ #endif
+
+-const CvScalar color_bwhite = cvScalar(200,200,255);
+-const CvScalar color_white  = cvScalar(255,255,255);
+-const CvScalar color_red    = cvScalar(0,0,255);
+-const CvScalar color_yellow = cvScalar(0,255,255);
+-const CvScalar color_black  = cvScalar(0,0,0);
+-const CvScalar color_gray   = cvScalar(100,100,100);
++const cv::Scalar color_bwhite = cv::Scalar(200,200,255);
++const cv::Scalar color_white  = cv::Scalar(255,255,255);
++const cv::Scalar color_red    = cv::Scalar(0,0,255);
++const cv::Scalar color_yellow = cv::Scalar(0,255,255);
++const cv::Scalar color_black  = cv::Scalar(0,0,0);
++const cv::Scalar color_gray   = cv::Scalar(100,100,100);
+
+ #define ASPECT_LINE  0
+ #define ASPECT_POINT 1
+@@ -54,17 +54,11 @@ bool g_lidar_debug_inf = false;
+
+ void drawGrid(cv::Mat& img, double scale)
+ {
+-    cv::line(img,cvPoint(0,0),cvPoint(img.cols,img.rows),color_black);
+-    cv::line(img,cvPoint(img.cols,0),cvPoint(0,img.rows),color_black);
+-    cv::line(img,cvPoint(img.cols/2,0),cvPoint(img.cols/2,img.rows),color_black);
+-    cv::line(img,cvPoint(0,img.rows/2),cvPoint(img.cols,img.rows/2),color_black);
++    cv::line(img,cv::Point(0,0),cv::Point(img.cols,img.rows),color_black);
++    cv::line(img,cv::Point(img.cols,0),cv::Point(0,img.rows),color_black);
++    cv::line(img,cv::Point(img.cols/2,0),cv::Point(img.cols/2,img.rows),color_black);
++    cv::line(img,cv::Point(0,img.rows/2),cv::Point(img.cols,img.rows/2),color_black);
+     const float step = (0.5 * scale); //mm
+-/*
+-    for (int xi=0; xi<img->width; xi+=step)
+-        cvLine(img,cvPoint(xi,0),cvPoint(xi,img->height),color_black);
+-    for (int yi=0; yi<img->height; yi+=step)
+-        cvLine(img,cvPoint(0,yi),cvPoint(img->width,yi),color_black);
+-*/
+     char buff [10];
+     float  rad_step=0;
+     std::string fmt = "%3.1fm";
+@@ -92,15 +86,15 @@ void drawGrid(cv::Mat& img, double scale)
+     for (float rad=0; rad<80; rad+=rad_step)
+     {
+         sprintf (buff,fmt.c_str(),float(rad)/2);
+-        cv::putText(img, buff, cvPoint(img.cols / 2, int(float(img.rows) / 2.0 - float(step) * rad)), cv::FONT_HERSHEY_SIMPLEX, 0.4, cvScalar(0, 0, 0), 1, cv::LINE_AA);
+-        cv::circle(img,cvPoint(img.cols/2,img.rows/2),(int)(step*rad),color_black);
++        cv::putText(img, buff, cv::Point(img.cols / 2, int(float(img.rows) / 2.0 - float(step) * rad)), cv::FONT_HERSHEY_SIMPLEX, 0.4, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);
++        cv::circle(img,cv::Point(img.cols/2,img.rows/2),(int)(step*rad),color_black);
+     }
+
+ }
+
+ void drawRobot (cv::Mat& img, double robot_radius, double scale)
+ {
+-    cv::rectangle(img,cvPoint(0,0),cvPoint(img.cols,img.rows),cvScalar(0,0,0),CV_FILLED);
++    cv::rectangle(img,cv::Point(0,0),cv::Point(img.cols,img.rows),cv::Scalar(0,0,0),cv::FILLED);
+
+     //draw a circle
+     double v1 = robot_radius*scale;
+@@ -116,7 +110,7 @@ void drawRobot (cv::Mat& img, double robot_radius, double scale)
+         v3 = 0;
+     }
+
+-    cv::circle(img, cv::Point(img.cols/2, img.rows/2), (int)(v1),color_gray,CV_FILLED);
++    cv::circle(img, cv::Point(img.cols/2, img.rows/2), (int)(v1),color_gray,cv::FILLED);
+     cv::circle(img, cv::Point(img.cols/2, img.rows/2), (int)(v2), color_black);
+     cv::circle(img, cv::Point(img.cols/2, img.rows/2), (int)(v3), color_black);
+ }
+@@ -130,7 +124,7 @@ void drawCompass(const yarp::sig::Vector* comp, cv::Mat& img, bool absolute)
+     int tx = 0;
+     int ty = 0;
+     char buff [20];
+-    cv::circle(img,cvPoint(img.cols/2,img.rows/2),250,color_black);
++    cv::circle(img,cv::Point(img.cols/2,img.rows/2),250,color_black);
+     for (int i=0; i<360; i+=10)
+     {
+         double ang;
+@@ -145,14 +139,14 @@ void drawCompass(const yarp::sig::Vector* comp, cv::Mat& img, bool absolute)
+         ey = int(260*cos(ang/180.0*M_PI)+img.rows/2);
+         tx = int(-275*sin(ang/180.0*M_PI)+img.cols/2);
+         ty = int(275*cos(ang/180.0*M_PI)+img.rows/2);
+-        cv::line(img,cvPoint(sx,sy),cvPoint(ex,ey),color_black);
++        cv::line(img,cv::Point(sx,sy),cv::Point(ex,ey),color_black);
+         cv::Size tempSize;
+         int lw;
+-        if      (i==0)     {sprintf(buff,"N");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cvPoint(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cvScalar(0, 0, 0), 1, cv::LINE_AA);}
+-        else if (i==90)    {sprintf(buff,"E");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cvPoint(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cvScalar(0, 0, 0), 1, cv::LINE_AA);}
+-        else if (i==180)   {sprintf(buff,"S");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cvPoint(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cvScalar(0, 0, 0), 1, cv::LINE_AA);}
+-        else if (i==270)   {sprintf(buff,"W");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cvPoint(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cvScalar(0, 0, 0), 1, cv::LINE_AA);}
+-        else               {sprintf(buff,"%d",i); tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.4, 1, &lw ); cv::putText(img, buff, cvPoint(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.4, cvScalar(0, 0, 0), 1, cv::LINE_AA);}
++        if      (i==0)     {sprintf(buff,"N");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cv::Point(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);}
++        else if (i==90)    {sprintf(buff,"E");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cv::Point(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);}
++        else if (i==180)   {sprintf(buff,"S");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cv::Point(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);}
++        else if (i==270)   {sprintf(buff,"W");    tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.8, 1, &lw ); cv::putText(img, buff, cv::Point(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.8, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);}
++        else               {sprintf(buff,"%d",i); tempSize = cv::getTextSize( buff, cv::FONT_HERSHEY_SIMPLEX, 0.4, 1, &lw ); cv::putText(img, buff, cv::Point(tx-tempSize.width/2,ty+tempSize.height/2), cv::FONT_HERSHEY_SIMPLEX, 0.4, cv::Scalar(0, 0, 0), 1, cv::LINE_AA);}
+     }
+ }
+
+@@ -173,11 +167,11 @@ void drawNav(const yarp::os::Bottle *display, cv::Mat& img, double scale)
+     double max_obs_dist = display->get(7).asFloat64();
+     double angle_g = display->get(8).asFloat64();
+
+-    CvPoint center;
++    cv::Point center;
+     center.x = (int)(img.cols/2  );
+     center.y = (int)(img.rows/2 );
+
+-    CvPoint ray;
++    cv::Point ray;
+     ray.x=int(200*sin(DEG2RAD*angle_f));
+     ray.y=-int(200*cos(DEG2RAD*angle_f));
+     ray.x += center.x;
+@@ -198,14 +192,14 @@ void drawNav(const yarp::os::Bottle *display, cv::Mat& img, double scale)
+     ray.y += center.y;
+     cv::line(img,center,ray,color_yellow,thickness);
+
+-    cv::circle(img,cvPoint(img.cols/2,img.rows/2),(int)(max_obs_dist*scale-1),color_black);
++    cv::circle(img,cv::Point(img.cols/2,img.rows/2),(int)(max_obs_dist*scale-1),color_black);
+ }
+
+ void drawLaser(const Vector *comp, std::vector<yarp::sig::LaserMeasurementData> *las, std::vector<yarp::sig::LaserMeasurementData> *lmap, cv::Mat& img, double angle_tot, int scans, double sens_position_x, double sens_position_y, double sens_position_t, double scale, bool absolute, bool verbose, int aspect)
+ {
+     img.setTo(cv::Scalar(0, 0, 0));
+-    cv::rectangle(img, cvPoint(0, 0), cvPoint(img.cols, img.rows), cvScalar(255, 0, 0), -1);
+-    CvPoint center;
++    cv::rectangle(img, cv::Point(0, 0), cv::Point(img.cols, img.rows), cv::Scalar(255, 0, 0), -1);
++    cv::Point center;
+
+     double center_angle=sens_position_t;
+     if (!absolute) {
+@@ -254,7 +248,7 @@ void drawLaser(const Vector *comp, std::vector<yarp::sig::LaserMeasurementData>
+                 double sensor_resolution = 0.5; //@@@fixme
+                 tt = -i * sensor_resolution - 90;
+                 //(*las)[i].get_polar(rr,tt);
+-                CvPoint ray;
++                cv::Point ray;
+                 //yDebug() << rr << tt;
+                 ray.x = 1.0 * cos(tt * DEG2RAD) * scale;
+                 ray.y = 1.0 * sin(tt * DEG2RAD) * scale;
+@@ -278,7 +272,7 @@ void drawLaser(const Vector *comp, std::vector<yarp::sig::LaserMeasurementData>
+                 double sensor_resolution = 0.5; //@@@fixme
+                 tt= - i * sensor_resolution - 90;
+                 //(*las)[i].get_polar(rr,tt);
+-                CvPoint ray;
++                cv::Point ray;
+                 //yDebug() << rr << tt;
+                 ray.x = 1.0 * cos(tt*DEG2RAD) * scale;
+                 ray.y = 1.0 * sin(tt*DEG2RAD) * scale;
+@@ -296,7 +290,7 @@ void drawLaser(const Vector *comp, std::vector<yarp::sig::LaserMeasurementData>
+         //else if (length>15)    length = 15; //15m maximum
+
+         //the following rotation is performed to have x axis aligned with screen vertical
+-        CvPoint ray;
++        cv::Point ray;
+         ray.x = int(-y*scale);
+         ray.y = int(-x*scale);
+         ray.x += center.x;
+@@ -318,7 +312,7 @@ void drawLaser(const Vector *comp, std::vector<yarp::sig::LaserMeasurementData>
+             double x = 0;
+             double y = 0;
+             (*lmap)[i].get_cartesian(x, y);
+-            CvPoint ray2;
++            cv::Point ray2;
+             ray2.x = -int(x*scale);
+             ray2.y = -int(y*scale);
+             ray2.x += (center.x - int((sens_position_x*scale)*sin(center_angle / 180 * M_PI)));
+@@ -438,7 +432,7 @@ int main(int argc, char *argv[])
+     std::string window_name = "LaserScannerGui connected to " + laserport;
+     cv::Mat img = cv::Mat(width, height, CV_8UC3);
+     cv::Mat img2 = cv::Mat(width, height, CV_8UC3);
+-    cvNamedWindow(window_name.c_str(),CV_WINDOW_AUTOSIZE);
++    cv::namedWindow(window_name.c_str(),cv::WINDOW_AUTOSIZE);
+
+     bool exit = false;
+     yarp::sig::Vector compass_data;
+@@ -446,13 +440,6 @@ int main(int argc, char *argv[])
+
+     while(!exit)
+     {
+-        void *v = cvGetWindowHandle(window_name.c_str());
+-        if (v == nullptr)
+-        {
+-            exit = true;
+-            break;
+-        }
+-
+         if (compass)
+         {
+             yarp::sig::Vector *cmp = compassInPort.read(false);
+@@ -519,9 +506,9 @@ int main(int argc, char *argv[])
+         SystemClock::delaySystem(double(period)/1000.0+0.005);
+
+         //if ESC is pressed, exit.
+-        int keypressed = cvWaitKey(2); //wait 2ms. Lower values do not work under Linux
++        int keypressed = cv::waitKey(2); //wait 2ms. Lower values do not work under Linux
+         keypressed &= 0xFF; //this mask is required in Linux systems
+-        if (keypressed == 27) {
++        if (keypressed == 27 || cv::getWindowProperty(window_name, cv::WND_PROP_VISIBLE) == 0) {
+             exit = true;
+         }
+         if(keypressed == 'w' && scale <500)
+@@ -597,7 +584,7 @@ int main(int argc, char *argv[])
+     compassInPort.close();
+     laserMapInPort.close();
+     navDisplayInPort.close();
+-    cvDestroyAllWindows();
++    cv::destroyAllWindows();
+     if (drv) {
+         delete drv;
+     }
+diff --git a/src/libYARP_cv/src/CMakeLists.txt b/src/libYARP_cv/src/CMakeLists.txt
+index bbe5eb962..47687ff24 100644
+--- a/src/libYARP_cv/src/CMakeLists.txt
++++ b/src/libYARP_cv/src/CMakeLists.txt
+@@ -20,7 +20,7 @@ target_include_directories(YARP_cv
+     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
+     $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
+ )
+-target_compile_features(YARP_conf INTERFACE cxx_std_17)
++target_compile_features(YARP_cv INTERFACE cxx_std_17)
+
+ target_link_libraries(YARP_cv INTERFACE YARP::YARP_sig)
+ list(APPEND YARP_cv_PUBLIC_DEPS YARP_sig)
+diff --git a/src/libYARP_cv/src/yarp/cv/Cv-inl.h b/src/libYARP_cv/src/yarp/cv/Cv-inl.h
+index 9a1926d55..80722d574 100644
+--- a/src/libYARP_cv/src/yarp/cv/Cv-inl.h
++++ b/src/libYARP_cv/src/yarp/cv/Cv-inl.h
+@@ -38,13 +38,13 @@ template<> struct convert_code_to_cv<yarp::sig::PixelMonoSigned> : std::integral
+ template<> struct convert_code_to_cv<yarp::sig::PixelFloat> : std::integral_constant<int, -1> {};
+ template<> struct convert_code_to_cv<yarp::sig::PixelInt> : std::integral_constant<int, -1> {};
+ template<> struct convert_code_to_cv<yarp::sig::PixelBgr> : std::integral_constant<int, -1> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelRgb> : std::integral_constant<int, CV_RGB2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelRgbSigned> : std::integral_constant<int, CV_RGB2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelRgbFloat> : std::integral_constant<int, CV_RGB2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelRgbInt> : std::integral_constant<int, CV_RGB2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelHsv> : std::integral_constant<int, CV_HSV2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelHsvFloat> : std::integral_constant<int, CV_HSV2BGR> {};
+-template<> struct convert_code_to_cv<yarp::sig::PixelRgba> : std::integral_constant<int, CV_RGBA2BGRA> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelRgb> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_RGB2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelRgbSigned> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_RGB2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelRgbFloat> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_RGB2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelRgbInt> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_RGB2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelHsv> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_HSV2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelHsvFloat> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_HSV2BGR> {};
++template<> struct convert_code_to_cv<yarp::sig::PixelRgba> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_RGBA2BGRA> {};
+ template<> struct convert_code_to_cv<yarp::sig::PixelBgra> : std::integral_constant<int, -1> {};
+
+ template <typename T>
+@@ -56,13 +56,13 @@ template<> struct convert_code_from_cv<yarp::sig::PixelMonoSigned> : std::integr
+ template<> struct convert_code_from_cv<yarp::sig::PixelFloat> : std::integral_constant<int, -1> {};
+ template<> struct convert_code_from_cv<yarp::sig::PixelInt> : std::integral_constant<int, -1> {};
+ template<> struct convert_code_from_cv<yarp::sig::PixelBgr> : std::integral_constant<int, -1> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelRgb> : std::integral_constant<int, CV_BGR2RGB> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelRgbSigned> : std::integral_constant<int, CV_BGR2RGB> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelRgbFloat> : std::integral_constant<int, CV_BGR2RGB> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelRgbInt> : std::integral_constant<int, CV_BGR2RGB> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelHsv> : std::integral_constant<int, CV_BGR2HSV> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelHsvFloat> : std::integral_constant<int, CV_BGR2HSV> {};
+-template<> struct convert_code_from_cv<yarp::sig::PixelRgba> : std::integral_constant<int, CV_BGRA2RGBA> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelRgb> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2RGB> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelRgbSigned> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2RGB> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelRgbFloat> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2RGB> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelRgbInt> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2RGB> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelHsv> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2HSV> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelHsvFloat> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGR2HSV> {};
++template<> struct convert_code_from_cv<yarp::sig::PixelRgba> : std::integral_constant<int, ::cv::ColorConversionCodes::COLOR_BGRA2RGBA> {};
+ template<> struct convert_code_from_cv<yarp::sig::PixelBgra> : std::integral_constant<int, -1> {};
+
+
+@@ -85,8 +85,8 @@ inline ::cv::Mat yarp::cv::toCvMat(yarp::sig::Image& yarpImage)
+ {
+     int val=-1;
+     int type=0;
+-    if      (yarpImage.getPixelCode() == VOCAB_PIXEL_RGB_INT) {type = CV_32SC1; val = CV_RGB2BGR;}
+-    else if (yarpImage.getPixelCode() == VOCAB_PIXEL_RGB) { type = CV_8UC3; val = CV_RGB2BGR;}
++    if      (yarpImage.getPixelCode() == VOCAB_PIXEL_RGB_INT) {type = CV_32SC1; val = ::cv::ColorConversionCodes::COLOR_RGB2BGR;}
++    else if (yarpImage.getPixelCode() == VOCAB_PIXEL_RGB) { type = CV_8UC3; val = ::cv::ColorConversionCodes::COLOR_RGB2BGR;}
+     else if (yarpImage.getPixelCode() == VOCAB_PIXEL_MONO_FLOAT) { type = CV_32FC1; val = -1;}
+     else
+     {
+diff --git a/src/libYARP_cv/src/yarp/cv/Cv.h b/src/libYARP_cv/src/yarp/cv/Cv.h
+index 34415a3fe..d40278149 100644
+--- a/src/libYARP_cv/src/yarp/cv/Cv.h
++++ b/src/libYARP_cv/src/yarp/cv/Cv.h
+@@ -10,7 +10,6 @@
+
+ #include <type_traits>
+ #include <opencv2/core/core.hpp>
+-#include <opencv2/imgproc/imgproc.hpp>
+-#include <opencv2/imgproc/types_c.h>
++#include <opencv2/imgproc.hpp>
+
+ namespace yarp::cv {

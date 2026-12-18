@@ -37,7 +37,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ace-8.0.6-h1a58f4a_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/alsa-lib-1.2.16.1-hb03c661_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ampl-asl-1.0.0-h5888daf_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/aom-3.9.1-hac33072_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/aom-3.14.1-pl5321h57e6904_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/asio-1.36.0-hecca717_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/assimp-6.0.5-h6b1a590_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/at-spi2-atk-2.38.0-h0630a04_3.tar.bz2
@@ -95,7 +95,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/epoxy-1.5.10-hb03c661_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/expat-2.8.1-hecca717_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fcl-0.7.0-h543440a_8.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.1.1-gpl_hee00b0e_901.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.1.2-gpl_h1bf8424_901.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/flann-1.9.2-he1b7b50_6.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fmt-12.1.0-h76c4fd7_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.3-h4db4eae_1.conda
@@ -168,7 +168,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libasprintf-0.25.1-h3f43e3d_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libasprintf-devel-0.25.1-h3f43e3d_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libass-0.17.4-h96ad9f0_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libavif16-1.4.2-hcfa2d63_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libavif16-1.4.2-h6d93d65_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libblas-3.11.0-9_h91f140b_blis.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libboost-1.88.0-hd24cca6_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libboost-devel-1.88.0-hfcd1e18_7.conda
@@ -272,24 +272,24 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libntlm-1.8-hb9d3cd8_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libode-0.16.6-hfb3b72f_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libogg-1.3.5-hd0c01bc_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopencv-4.13.0-qt6_py314h4df8416_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopencv-5.0.0-headless_h35a6498_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopengl-1.7.0-ha4b6fd6_5.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopengl-devel-1.7.0-ha4b6fd6_5.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopentelemetry-cpp-1.27.0-h9692893_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopentelemetry-cpp-headers-1.27.0-ha770c72_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-2026.0.0-hb56ce9e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-batch-plugin-2026.0.0-hd85de46_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2026.0.0-hd85de46_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2026.0.0-hd41364c_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-cpu-plugin-2026.0.0-hb56ce9e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2026.0.0-hb56ce9e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2026.0.0-hb56ce9e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-ir-frontend-2026.0.0-hd41364c_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2026.0.0-h7a07914_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-paddle-frontend-2026.0.0-h7a07914_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-pytorch-frontend-2026.0.0-hecca717_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-frontend-2026.0.0-h78e8023_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hecca717_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-2026.2.1-h1f0fae8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-batch-plugin-2026.2.1-h7e124b3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2026.2.1-h7e124b3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2026.2.1-hd41364c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-cpu-plugin-2026.2.1-h1f0fae8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2026.2.1-h1f0fae8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2026.2.1-h1f0fae8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-ir-frontend-2026.2.1-hd41364c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2026.2.1-h7a07914_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-paddle-frontend-2026.2.1-h7a07914_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-pytorch-frontend-2026.2.1-hecca717_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-frontend-2026.2.1-h78e8023_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2026.2.1-hecca717_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopus-1.6.1-hebe6cf0_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libpciaccess-0.19-hb03c661_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libplacebo-7.360.1-h9eeb4b2_0.conda
@@ -366,7 +366,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ogre-next-2.3.3-ha916a4f_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/onnxruntime-cpp-1.28.0-hc421db2_0_cpu.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/opencl-headers-2025.06.13-hecca717_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/opencv-4.13.0-qt6_py314h1f08f72_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/opencv-5.0.0-headless_h47a1348_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/openexr-3.4.15-ha9edf89_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/openh264-2.6.0-h8c49934_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/openjpeg-2.5.4-h55fea9a_0.conda
@@ -391,7 +391,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pthread-stubs-0.4-hb03c661_1003.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pugixml-1.15-h3f63f65_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pulseaudio-client-17.0-h9a6aba3_3.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/py-opencv-4.13.0-qt6_py314h9060c7b_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/py-opencv-5.0.0-headless_h75b7ce4_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pyqt-5.15.11-py314h92491ac_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pyqt5-sip-12.17.0-py314ha160325_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/pyqtwebengine-5.15.11-py314hb4c45cb_2.conda
@@ -1126,7 +1126,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/_openmp_mutex-4.5-7_kmp_llvm.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ace-8.0.6-hca0b1a4_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ampl-asl-1.0.0-h240833e_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/aom-3.9.1-hf036a51_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/aom-3.14.1-pl5321hf898372_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/asio-1.36.0-hcc62823_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/assimp-6.0.5-h16ac27b_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/atk-1.0-2.38.0-h4bec284_2.conda
@@ -1187,7 +1187,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/epoxy-1.5.10-h8616949_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/expat-2.8.1-hcc62823_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/fcl-0.7.0-h229c9af_8.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.1.1-gpl_h367c363_101.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.1.2-gpl_h86dc8a2_100.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/flann-1.9.2-h64d8cb7_6.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/fmt-12.1.0-he6aba6a_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/fontconfig-2.18.3-h7f3b9c9_1.conda
@@ -1250,7 +1250,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libasprintf-0.25.1-h3184127_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libasprintf-devel-0.25.1-h3184127_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libass-0.17.4-h87c4fc2_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libavif16-1.4.2-h9d3eb37_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libavif16-1.4.2-hc8267be_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libblas-3.11.0-9_he492b99_openblas.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libboost-1.88.0-h5950822_7.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libboost-devel-1.88.0-hd676150_7.conda
@@ -1347,20 +1347,20 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libode-0.16.6-hea8d68e_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libogg-1.3.5-he3325bb_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenblas-0.3.34-openmp_h9e49c7b_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopencv-4.13.0-qt6_py314h07697bd_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopencv-5.0.0-headless_h2a86191_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libopentelemetry-cpp-1.27.0-h7a0a166_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libopentelemetry-cpp-headers-1.27.0-h694c41f_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-2026.0.0-hb00a3bc_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-batch-plugin-2026.0.0-hb282e6e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-plugin-2026.0.0-hb282e6e_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-hetero-plugin-2026.0.0-hdd33d0b_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-intel-cpu-plugin-2026.0.0-hb00a3bc_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-ir-frontend-2026.0.0-hdd33d0b_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-onnx-frontend-2026.0.0-h4178b9d_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-paddle-frontend-2026.0.0-h4178b9d_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-pytorch-frontend-2026.0.0-hcc62823_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-frontend-2026.0.0-hc17a88c_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hcc62823_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-2026.2.0-hb00a3bc_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-batch-plugin-2026.2.0-hb282e6e_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-plugin-2026.2.0-hb282e6e_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-hetero-plugin-2026.2.0-hdd33d0b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-intel-cpu-plugin-2026.2.0-hb00a3bc_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-ir-frontend-2026.2.0-hdd33d0b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-onnx-frontend-2026.2.0-h4178b9d_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-paddle-frontend-2026.2.0-h4178b9d_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-pytorch-frontend-2026.2.0-hcc62823_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-frontend-2026.2.0-hc17a88c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-lite-frontend-2026.2.0-hcc62823_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libopus-1.6.1-had63097_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libplacebo-7.360.1-he17f467_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libpng-1.6.58-h4382c61_1.conda
@@ -1423,7 +1423,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ogre-1.10.12.1-hede08fc_9.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ogre-next-2.3.3-h0aac46b_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/onnxruntime-cpp-1.22.2-h30197ef_1_cpu.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/opencv-4.13.0-qt6_py314h76723b7_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/opencv-5.0.0-headless_hce3425a_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/openexr-3.4.15-ha5ed679_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/openh264-2.6.0-h29fea0d_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/openjpeg-2.5.4-h52bb76a_0.conda
@@ -1447,7 +1447,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/psutil-7.2.2-py314h17af80e_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/pthread-stubs-0.4-ha1e9b39_1003.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/pugixml-1.15-h46091d4_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/py-opencv-4.13.0-qt6_py314h4ab059d_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/py-opencv-5.0.0-headless_h1d18f3f_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/pyqt-5.15.11-py314hf791c31_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/pyqt5-sip-12.17.0-py314h0c8d1e5_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/pyqtwebengine-5.15.11-py314hb52c834_2.conda
@@ -2231,21 +2231,21 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/libnghttp2-1.68.1-hac47afa_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libode-0.16.6-hf7748cc_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libogg-1.3.5-h2466b09_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopencv-4.13.0-qt6_py314h6d5cc6a_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopencv-5.0.0-headless_h85f379c_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libopentelemetry-cpp-1.27.0-hc88f397_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libopentelemetry-cpp-headers-1.27.0-h57928b3_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-2026.0.0-h21f3657_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-batch-plugin-2026.0.0-hd058e20_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-plugin-2026.0.0-hd058e20_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-hetero-plugin-2026.0.0-hc39e7c6_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-cpu-plugin-2026.0.0-h21f3657_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-gpu-plugin-2026.0.0-h21f3657_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-ir-frontend-2026.0.0-hc39e7c6_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-onnx-frontend-2026.0.0-h6c1d531_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-paddle-frontend-2026.0.0-h6c1d531_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-pytorch-frontend-2026.0.0-hac47afa_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-frontend-2026.0.0-hd197250_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hac47afa_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-2026.2.1-h2f25fdd_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-batch-plugin-2026.2.1-hd74cc32_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-plugin-2026.2.1-hd74cc32_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-hetero-plugin-2026.2.1-hc39e7c6_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-cpu-plugin-2026.2.1-h2f25fdd_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-gpu-plugin-2026.2.1-h2f25fdd_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-ir-frontend-2026.2.1-hc39e7c6_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-onnx-frontend-2026.2.1-h6c1d531_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-paddle-frontend-2026.2.1-h6c1d531_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-pytorch-frontend-2026.2.1-hac47afa_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-frontend-2026.2.1-hd197250_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-lite-frontend-2026.2.1-hac47afa_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libopus-1.6.1-h6a83c73_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libpng-1.6.58-hdc8cecf_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libpq-18.6-h6b13b41_0.conda
@@ -2300,7 +2300,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/ogre-next-2.3.3-hb2de451_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/onnxruntime-cpp-1.28.0-h50ebc8d_0_cpu.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/opencl-headers-2025.06.13-h826ebb9_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/opencv-4.13.0-qt6_py314h1ec23c5_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/opencv-5.0.0-headless_h411e174_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/openexr-3.4.15-hea798b2_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/openh264-2.6.0-h1eab103_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/openjpeg-2.5.4-h0e57b4f_0.conda
@@ -2323,7 +2323,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py314hc5dbbe4_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/pthread-stubs-0.4-hba3369d_1003.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/pugixml-1.15-h372dad0_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/py-opencv-4.13.0-qt6_py314h28b45be_606.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/py-opencv-5.0.0-headless_h6c993bd_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/pyqt-5.15.11-py314h6044788_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/pyqt5-sip-12.17.0-py314h13fbf68_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/pyqtwebengine-5.15.11-py314hc416207_2.conda
@@ -6656,6 +6656,20 @@ packages:
     - ampl-asl >=1.0.0,<1.0.1.0a0
   size: 516511
   timestamp: 1732439392742
+- conda: https://conda.anaconda.org/conda-forge/linux-64/aom-3.14.1-pl5321h57e6904_2.conda
+  sha256: bcfe516fdebf4503ab10c7968ee880774ce1adee6e055738ca53c81745cfdd58
+  md5: 5fabcad67aa128f07f269066ee7fdde6
+  depends:
+  - libstdcxx >=15
+  - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
+  license: BSD-2-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - aom >=3.14.1,<3.15.0a0
+  size: 3246374
+  timestamp: 1787256015178
 - conda: https://conda.anaconda.org/conda-forge/linux-64/aom-3.9.1-hac33072_0.conda
   sha256: b08ef033817b5f9f76ce62dfcac7694e7b6b4006420372de22494503decac855
   md5: 346722a0be40f6edc53f12640d301338
@@ -8357,44 +8371,44 @@ packages:
     - ffmpeg >=8.0.1,<9.0a0
   size: 12479894
   timestamp: 1769713683312
-- conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.1.1-gpl_hee00b0e_901.conda
-  sha256: 6af3f45857478c28fa134e23a8ab7a81ce63cdd29aa2d899232eb7d9410b26e7
-  md5: 57b938a79ebb6b996505ea79394bd0c9
+- conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.1.2-gpl_h1bf8424_901.conda
+  sha256: 2d56b0d90a1e581e296a41aa0a0443c85f918a94780e779a23005be9128627be
+  md5: 0c457f1b2384bb0aa984831a79021a66
   depends:
   - __glibc >=2.17,<3.0.a0
-  - alsa-lib >=1.2.15.3,<1.3.0a0
-  - aom >=3.9.1,<3.10.0a0
+  - alsa-lib >=1.2.16.1,<1.3.0a0
+  - aom >=3.14.1,<3.15.0a0
   - bzip2 >=1.0.8,<2.0a0
   - dav1d >=1.2.1,<1.2.2.0a0
-  - fontconfig >=2.17.1,<3.0a0
+  - fontconfig >=2.18.1,<3.0a0
   - fonts-conda-ecosystem
   - gmp >=6.3.0,<7.0a0
-  - harfbuzz >=14.2.0
+  - harfbuzz >=14.2.1
   - lame >=3.100,<3.101.0a0
   - libass >=0.17.4,<0.17.5.0a0
-  - libexpat >=2.8.0,<3.0a0
+  - libexpat >=2.8.1,<3.0a0
   - libfreetype >=2.14.3
   - libfreetype6 >=2.14.3
   - libgcc >=14
   - libiconv >=1.18,<2.0a0
   - libjxl >=0.11,<0.12.0a0
   - liblzma >=5.8.3,<6.0a0
-  - libopenvino >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-batch-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-hetero-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-cpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-gpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-npu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
+  - libopenvino >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-batch-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-hetero-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-cpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-gpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-npu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-ir-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-onnx-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-paddle-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-pytorch-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-lite-frontend >=2026.2.1,<2026.2.2.0a0
   - libopus >=1.6.1,<2.0a0
   - libplacebo >=7.360.1,<7.361.0a0
-  - librsvg >=2.62.1,<3.0a0
+  - librsvg >=2.62.3,<3.0a0
   - libstdcxx >=14
   - libva >=2.23.0,<3.0a0
   - libvorbis >=1.3.7,<1.4.0a0
@@ -8407,7 +8421,7 @@ packages:
   - libxml2-16 >=2.14.6
   - libzlib >=1.3.2,<2.0a0
   - openh264 >=2.6.0,<2.6.1.0a0
-  - openssl >=3.5.6,<4.0a0
+  - openssl >=3.5.7,<4.0a0
   - pulseaudio-client >=17.0,<17.1.0a0
   - sdl2 >=2.32.56,<3.0a0
   - shaderc >=2026.2,<2026.3.0a0
@@ -8421,9 +8435,9 @@ packages:
   license_family: GPL
   run_exports:
     weak:
-    - ffmpeg >=8.1.1,<9.0a0
-  size: 12983934
-  timestamp: 1777900506207
+    - ffmpeg >=8.1.2,<9.0a0
+  size: 13078770
+  timestamp: 1782260267617
 - conda: https://conda.anaconda.org/conda-forge/linux-64/flann-1.9.2-he1b7b50_6.conda
   sha256: 690c6e8204678d40fff369c96110735a1a6f0b47256359676aa26176a151a4a6
   md5: e5d172b12683fccd78ab3446c9a29707
@@ -10334,6 +10348,23 @@ packages:
     - libattr >=2.5.2,<2.6.0a0
   size: 53316
   timestamp: 1773595896163
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libavif16-1.4.2-h6d93d65_2.conda
+  sha256: dcc3af160ac1340f21dc46204135b8a482f81af209f392040f0351b11e14ccb0
+  md5: 1893869da150ecb924d769c3733e2a9b
+  depends:
+  - libgcc >=14
+  - __glibc >=2.17,<3.0.a0
+  - dav1d >=1.2.1,<1.2.2.0a0
+  - svt-av1 >=4.0.1,<4.0.2.0a0
+  - rav1e >=0.8.1,<0.9.0a0
+  - aom >=3.14.1,<3.15.0a0
+  license: BSD-2-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libavif16 >=1.4.2,<2.0a0
+  size: 165185
+  timestamp: 1782983774262
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libavif16-1.4.2-hcfa2d63_0.conda
   sha256: 10c362ae43bce56f7ff88b51f8bd3a867d081585ce0fd1d7cb6271a28143a5f9
   md5: 12f487a194816b619d5da0c53680c92e
@@ -13685,6 +13716,7 @@ packages:
   - numpy >=1.23,<3
   - openexr >=3.4.9,<3.5.0a0
   - qt6-main >=6.10.2,<6.11.0a0
+  - libabseil >=20250512.1,<20250513.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
@@ -13692,59 +13724,55 @@ packages:
     - libopencv >=4.13.0,<4.13.1.0a0
   size: 33395265
   timestamp: 1775917845453
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopencv-4.13.0-qt6_py314h4df8416_606.conda
-  sha256: 6e696e140a746ed44db86ab66deffbd1a285a7002baadf93834923a4e39ee831
-  md5: 8066ff620ecab5106f91928f63fcb129
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopencv-5.0.0-headless_h35a6498_1.conda
+  sha256: e732dbf15dccd2fcd65c8fbf8a729b236f0c63a3c0316d80cb6da1418f77a452
+  md5: c064d1442ccaefb7dbd7961f1aec0b39
   depends:
   - __glibc >=2.17,<3.0.a0
   - _openmp_mutex >=4.5
-  - ffmpeg >=8.0.1,<9.0a0
-  - harfbuzz >=14.1.0
+  - ffmpeg >=8.1.2,<9.0a0
+  - harfbuzz >=14.2.1
   - hdf5 >=1.14.6,<1.14.7.0a0
   - imath >=3.2.2,<3.2.3.0a0
-  - jasper >=4.2.9,<5.0a0
-  - libavif16 >=1.4.1,<2.0a0
+  - libavif16 >=1.4.2,<2.0a0
   - libcblas >=3.9.0,<4.0a0
-  - libegl >=1.7.0,<2.0a0
-  - libexpat >=2.7.5,<3.0a0
+  - libexpat >=2.8.1,<3.0a0
   - libfreetype >=2.14.3
   - libfreetype6 >=2.14.3
   - libgcc >=14
-  - libgl >=1.7.0,<2.0a0
   - libiconv >=1.18,<2.0a0
-  - libjpeg-turbo >=3.1.2,<4.0a0
+  - libjpeg-turbo >=3.1.4.1,<4.0a0
   - libjxl >=0.11,<0.12.0a0
   - liblapack >=3.9.0,<4.0a0
   - liblapacke >=3.9.0,<4.0a0
-  - libopenvino >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-batch-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-hetero-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-cpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-gpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-npu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  - libpng >=1.6.57,<1.7.0a0
+  - libopenvino >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-batch-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-hetero-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-cpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-gpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-npu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-ir-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-onnx-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-paddle-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-pytorch-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-lite-frontend >=2026.2.1,<2026.2.2.0a0
+  - libpng >=1.6.58,<1.7.0a0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libstdcxx >=14
   - libtiff >=4.7.1,<4.8.0a0
   - libwebp-base >=1.6.0,<2.0a0
   - libzlib >=1.3.2,<2.0a0
-  - numpy >=1.23,<3
-  - openexr >=3.4.9,<3.5.0a0
-  - qt6-main >=6.10.2,<6.11.0a0
+  - openexr >=3.4.13,<3.5.0a0
+  - openjpeg >=2.5.4,<3.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
     weak:
-    - libopencv >=4.13.0,<4.13.1.0a0
-  size: 33363884
-  timestamp: 1775917830651
+    - libopencv >=5.0.0,<5.0.1.0a0
+  size: 34916803
+  timestamp: 1782305628715
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopengl-1.7.0-ha4b6fd6_5.conda
   sha256: 7bdca717c840e17d7dd050f925dd964da61086c2612b8579a4ff4147105f291f
   md5: d207a2e9bae9da476bc0a603215d5167
@@ -13811,22 +13839,22 @@ packages:
     - libopenvino >=2025.4.1,<2025.4.2.0a0
   size: 6504144
   timestamp: 1769904250547
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-2026.0.0-hb56ce9e_1.conda
-  sha256: a396a2d1aa267f21c98717ac097138b32e41e4c40ae501729bded3801476eeb5
-  md5: 9f0596e995efe372c470ff45c93131cb
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-2026.2.1-h1f0fae8_0.conda
+  sha256: 359ebf5f33d781b82fa20f7e37ae1428ae164eab71a1083d56c45a4eea6a59d4
+  md5: ec442fe25ba489c4891760284a653ad5
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
   - libstdcxx >=14
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino >=2026.0.0,<2026.0.1.0a0
-  size: 6582302
-  timestamp: 1772727204779
+    - libopenvino >=2026.2.1,<2026.2.2.0a0
+  size: 6808640
+  timestamp: 1781861971161
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-batch-plugin-2025.4.1-hd85de46_1.conda
   sha256: 7ec8faf6b4541f098b5c5c399b971075a1cca0a9bec19aa4ed4e70a88026496c
   md5: 937020cf4502334abd149c0393d1f50e
@@ -13839,20 +13867,20 @@ packages:
   run_exports: {}
   size: 114792
   timestamp: 1769904275716
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-batch-plugin-2026.0.0-hd85de46_1.conda
-  sha256: 286de85805dc69ce0bd25367ae2a20c8096ddef35eb2483474eb246dacd5387e
-  md5: ee41df976413676f794af2785b291b0c
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-batch-plugin-2026.2.1-h7e124b3_0.conda
+  sha256: 06aa73ee3e5ad42accb9c49efa611b2c0e55d3d289011e25609e2ff9ef55beca
+  md5: 7ed9332302888b52d2c2e0e0314a3551
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 114431
-  timestamp: 1772727230331
+  size: 114872
+  timestamp: 1781861991517
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2025.4.1-hd85de46_1.conda
   sha256: aee3ae9d91a098263023fc2cb4b2d1e58a7111984c6503ae6e7c8e1169338f02
   md5: d6e354f426f1a7a818a5ddcd930eec32
@@ -13865,20 +13893,20 @@ packages:
   run_exports: {}
   size: 250114
   timestamp: 1769904292210
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2026.0.0-hd85de46_1.conda
-  sha256: 9988ed6339a5eb044ae8d079e2b22f5a310c41e49a0cf716057f30b21ef9cec2
-  md5: ca025fa5c42ba94453636a2ae333de6b
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2026.2.1-h7e124b3_0.conda
+  sha256: d66c56521195650637ce9a9ff69574c8cf6504de09fbe3a93f3570a48afef00c
+  md5: dc6b534dd7bb283ed9b90265b4e1daec
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 249056
-  timestamp: 1772727247597
+  size: 251243
+  timestamp: 1781862003942
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2025.4.1-hd41364c_1.conda
   sha256: bcf3d31a2bcc666b848506fb52b2979a28d7035e9942d39121d4ea64a27bfbfb
   md5: 4fc70db8bc65b02ee9f0af2b76c7fa11
@@ -13891,20 +13919,20 @@ packages:
   run_exports: {}
   size: 212030
   timestamp: 1769904308850
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2026.0.0-hd41364c_1.conda
-  sha256: c7db498aeda5b0f36b347f4211b93b66ba108faaf54157a08bae8fa3c3af5f81
-  md5: 07a23e96db38f63d9763f666b2db66aa
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2026.2.1-hd41364c_0.conda
+  sha256: 6bb7e901f8dac9aede5129eac09d20019883863187413fea753932e012041d17
+  md5: 9f4c3874f4dad7144bb22aa2c5738163
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   - pugixml >=1.15,<1.16.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 211582
-  timestamp: 1772727264950
+  size: 215859
+  timestamp: 1781862014684
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-cpu-plugin-2025.4.1-hb56ce9e_1.conda
   sha256: 0ce2e257c87076aff0a19f4b9bb79a40fcfea04090e66b2f960cb341b9860c8e
   md5: 2b9d3633dd182fa09a4ee935d841e0cb
@@ -13918,21 +13946,21 @@ packages:
   run_exports: {}
   size: 12956806
   timestamp: 1769904325853
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-cpu-plugin-2026.0.0-hb56ce9e_1.conda
-  sha256: 01a28c0bd1f205b3800e7759e30bc8e8a75836e0d5a73a745b4da42837bbb174
-  md5: b43b96578573ddbcc8d084ae6e44c964
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-cpu-plugin-2026.2.1-h1f0fae8_0.conda
+  sha256: 1c252564fa4bce1116ade1ac2391dee953c1a32c8c27e33c317f4bee76f8fb0d
+  md5: c04e7e7ad7eb07a4d42e6dec4af470e1
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 13173323
-  timestamp: 1772727282718
+  size: 13615152
+  timestamp: 1781862026012
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2025.4.1-hb56ce9e_1.conda
   sha256: ca1981eb418551a6dbf0ab754a2b7297aae1131e36cde9001862ffdf23625f9d
   md5: 1d2c0d22a6e2da0f7bcab32e9fe685d3
@@ -13947,22 +13975,22 @@ packages:
   run_exports: {}
   size: 11421657
   timestamp: 1769904366195
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2026.0.0-hb56ce9e_1.conda
-  sha256: 720b87e1d5f1a10c577e040d4bf425072a978e925c6dfab8b1551bc848007c94
-  md5: 26e8e92c90d1a22af6eac8e9507d9b8f
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2026.2.1-h1f0fae8_0.conda
+  sha256: b92fb19d7b1a8326f215c8d86183d17783f5fe973c567652a92d2a2e063a9c50
+  md5: d50c93b6826b14c38015df51e1c3175b
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
-  - ocl-icd >=2.3.3,<3.0a0
+  - ocl-icd >=2.3.4,<3.0a0
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 11402462
-  timestamp: 1772727323957
+  size: 12363489
+  timestamp: 1781862058675
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2025.4.1-hb56ce9e_1.conda
   sha256: 0b3bb86bceb8f5f0d074c26f697e3dfc638f5886754d31252db3aff8a1608e82
   md5: feb5d4c644bba35147fbcf375a4962ed
@@ -13977,22 +14005,22 @@ packages:
   run_exports: {}
   size: 1743490
   timestamp: 1769904403110
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2026.0.0-hb56ce9e_1.conda
-  sha256: df7eb2b23a1af38f2cd2281353309f2e2a04da1374ecedc7c6745c2a67ba617c
-  md5: 01ba8b179ac45b2b37fe2d4225dddcc7
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2026.2.1-h1f0fae8_0.conda
+  sha256: 1e03f956529e14f0ee6592d69beb2e96f3b48e9d9b1e5431b54408ef337fcbfe
+  md5: f3e8e367237c3193e9f2103ff801dd5a
   depends:
   - __glibc >=2.17,<3.0.a0
-  - level-zero >=1.28.2,<2.0a0
+  - level-zero >=1.29.0,<2.0a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 1994640
-  timestamp: 1772727360780
+  size: 2625212
+  timestamp: 1781862087967
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-ir-frontend-2025.4.1-hd41364c_1.conda
   sha256: 124df6a82752ac14b7d08a4345be7a5d7295183e7f76a7960af97e0b869d754d
   md5: 07d4163e2859d645d065f2a627d5595a
@@ -14007,22 +14035,22 @@ packages:
     - libopenvino-ir-frontend >=2025.4.1,<2025.4.2.0a0
   size: 200411
   timestamp: 1769904421156
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-ir-frontend-2026.0.0-hd41364c_1.conda
-  sha256: 8e7356b0b80b3f180615e264694d6811d388b210155d419553ff64e42f78ffa0
-  md5: aa002c4d343b01cdcc458c95cd071d1b
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-ir-frontend-2026.2.1-hd41364c_0.conda
+  sha256: ac0b1b08cd7d3ae4b4231bbc35fafe0c7b5fcb2ddd09d61d1773846b9fa7508b
+  md5: 2720c6a739bff56d850422f5550924ab
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   - pugixml >=1.15,<1.16.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 192778
-  timestamp: 1772727380069
+    - libopenvino-ir-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 201278
+  timestamp: 1781862100893
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2025.4.1-h1862bb8_1.conda
   sha256: 22faa2b16c13558c3e245f12deffca6f89e22752dd0135c0826fbbeb43e90603
   md5: 195f9d73c2ca55de60846d8bd274cf41
@@ -14039,24 +14067,24 @@ packages:
     - libopenvino-onnx-frontend >=2025.4.1,<2025.4.2.0a0
   size: 1902792
   timestamp: 1769904438153
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2026.0.0-h7a07914_1.conda
-  sha256: 35a68214201e807bd9a31f94e618cb6a5385198e89eef46dde6c122cff77da58
-  md5: 218084544c2e7e78e4b8877ec37b8cdb
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2026.2.1-h7a07914_0.conda
+  sha256: 6ded75f33541fa9eb0b9a30ecab232f5683546c35da5cf9a494546da14e8a0df
+  md5: 7fdc943e958611c651512530459c71d4
   depends:
   - __glibc >=2.17,<3.0.a0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libstdcxx >=14
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 1860687
-  timestamp: 1772727397981
+    - libopenvino-onnx-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 1945050
+  timestamp: 1781862113537
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-paddle-frontend-2025.4.1-h1862bb8_1.conda
   sha256: f03aba53f64b0e2dae1989f9ff680fdc955d087424e1e00c34f3436815c49f18
   md5: 0ccbdeaf77b0dc8b09cbacd756c2250f
@@ -14073,24 +14101,24 @@ packages:
     - libopenvino-paddle-frontend >=2025.4.1,<2025.4.2.0a0
   size: 745483
   timestamp: 1769904456844
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-paddle-frontend-2026.0.0-h7a07914_1.conda
-  sha256: cb37b717480207a66443a93d4342cf88210a74c0820fc0edd70e4fc791a64779
-  md5: 74915e5e271ef76a89f711eff5959a75
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-paddle-frontend-2026.2.1-h7a07914_0.conda
+  sha256: d3d8bb8ba8ef57a54d81a140cb9256434561ccfa667474fc5c412284c8c956f3
+  md5: caf9604a769c29952042277dc6012140
   depends:
   - __glibc >=2.17,<3.0.a0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libstdcxx >=14
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 684224
-  timestamp: 1772727417276
+    - libopenvino-paddle-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 691255
+  timestamp: 1781862126296
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-pytorch-frontend-2025.4.1-hecca717_1.conda
   sha256: 5edd997be35bbdda6c8916de46a4ae7f321af6a6b07ba136228404cb713bcbe9
   md5: 8d6450b5a6a5c33439a38b954511eb45
@@ -14104,21 +14132,21 @@ packages:
     - libopenvino-pytorch-frontend >=2025.4.1,<2025.4.2.0a0
   size: 1266512
   timestamp: 1769904473901
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-pytorch-frontend-2026.0.0-hecca717_1.conda
-  sha256: 086469e5cd8bfde48975fe8641a7d6924e3da00d75dd06c99e03a78df03a0568
-  md5: 559ef86008749861a53025f669004f18
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-pytorch-frontend-2026.2.1-hecca717_0.conda
+  sha256: 187af1c93e55df819683882863c327a784c07adb5a834753a39570a6b269e53d
+  md5: f667aba7cb628a70030160744634b273
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 1185558
-  timestamp: 1772727435039
+    - libopenvino-pytorch-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 1228072
+  timestamp: 1781862137415
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-frontend-2025.4.1-h0767aad_1.conda
   sha256: 15aa71394abf35d3a25d2d8f68e419f9dbbc57a0849bc1f8ae34589b77f96aa7
   md5: 9de5caa2cccb13b7bb765a915edb5aa8
@@ -14136,15 +14164,15 @@ packages:
     - libopenvino-tensorflow-frontend >=2025.4.1,<2025.4.2.0a0
   size: 1324086
   timestamp: 1769904491964
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-frontend-2026.0.0-h78e8023_1.conda
-  sha256: 3a9a404bc9fd39e7395d49f4bd8facb58a01a31aeceabe8723a9d4f8eb5cc381
-  md5: fb20f4234bc0e29af1baa13d35e36785
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-frontend-2026.2.1-h78e8023_0.conda
+  sha256: 8e127764ec624dddd0d237799079a755fc30c25a4612490454869acb94e21208
+  md5: 7ddcaa8f5b954cb83bc54ec8c0fa4774
   depends:
   - __glibc >=2.17,<3.0.a0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libstdcxx >=14
   - snappy >=1.2.2,<1.3.0a0
@@ -14152,9 +14180,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 1257870
-  timestamp: 1772727453738
+    - libopenvino-tensorflow-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 1283493
+  timestamp: 1781862149739
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2025.4.1-hecca717_1.conda
   sha256: 13d8f823cd137bcfa7830c13e114e43288b4d43f5d599c4bec3e8f9d07233a29
   md5: 1a9afdd2b66ba2da54b31298d63e352e
@@ -14168,21 +14196,21 @@ packages:
     - libopenvino-tensorflow-lite-frontend >=2025.4.1,<2025.4.2.0a0
   size: 496261
   timestamp: 1769904509651
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hecca717_1.conda
-  sha256: e7cee37c92ed0b62c0458c13937b6ad66319f1879f236a31c3a67391a999f429
-  md5: 0f0281435478b981f672a44d0029018c
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2026.2.1-hecca717_0.conda
+  sha256: 538de764f715376cfd6a4469b0418642d8b87e8cc92895e335b9e09338bd8dea
+  md5: 263109d4775fce2644e102b905645299
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=14
-  - libopenvino 2026.0.0 hb56ce9e_1
+  - libopenvino 2026.2.1 h1f0fae8_0
   - libstdcxx >=14
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 456585
-  timestamp: 1772727473378
+    - libopenvino-tensorflow-lite-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 502319
+  timestamp: 1781862161304
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libopus-1.6.1-hebe6cf0_1.conda
   sha256: 82873b6c8478e19ab7aef0828ad3619b6633ad185a90a52f39dcb2c30c0c075e
   md5: 8a1d977c3d77666406a40c0ab648ff52
@@ -16363,20 +16391,18 @@ packages:
   run_exports: {}
   size: 28596
   timestamp: 1775917930319
-- conda: https://conda.anaconda.org/conda-forge/linux-64/opencv-4.13.0-qt6_py314h1f08f72_606.conda
-  sha256: 9382841532f1002ff77b1f0dceeb9866ccd30ee2f31af7aadbf2dbfc9d85bc09
-  md5: 395450f360de803b253d72ae1cccff1a
+- conda: https://conda.anaconda.org/conda-forge/linux-64/opencv-5.0.0-headless_h47a1348_1.conda
+  noarch: python
+  sha256: b218a6e496d1ab0df4be3566bce5add84ff4653eb8540d9782752a06ff36059c
+  md5: b9a3a9b0788c9980777e8e9470730435
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h4df8416_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - py-opencv 4.13.0 qt6_py314h9060c7b_606
-  - python_abi 3.14.* *_cp314
+  - libopencv 5.0.0 headless_h35a6498_1
+  - py-opencv 5.0.0 headless_h75b7ce4_1
   license: Apache-2.0
   license_family: Apache
   run_exports: {}
-  size: 28349
-  timestamp: 1775917913128
+  size: 48890
+  timestamp: 1782305754846
 - conda: https://conda.anaconda.org/conda-forge/linux-64/openexr-3.4.15-ha9edf89_0.conda
   sha256: 20eb5025e7dabe02bc89bbdb325ab74cf9193314676775288a392df2edec130d
   md5: c9800c3c6d231e777ca98ac9024cb5cc
@@ -17121,23 +17147,23 @@ packages:
     - py-opencv >=4.13.0,<5.0a0
   size: 1154954
   timestamp: 1775917916130
-- conda: https://conda.anaconda.org/conda-forge/linux-64/py-opencv-4.13.0-qt6_py314h9060c7b_606.conda
-  sha256: ac773262cd722517750c1675ebba50b42622545c95f21335bc73dca7674d7add
-  md5: 354e08d30cd883147d504eb7dd2bbcb9
+- conda: https://conda.anaconda.org/conda-forge/linux-64/py-opencv-5.0.0-headless_h75b7ce4_1.conda
+  noarch: python
+  sha256: 61f1bd785738c992d6446b6f144c87e0c0c67f297bc2590d19f0ab18512eed95
+  md5: cee3a81edbe2d8d9d7289d3fd8bb0adf
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h4df8416_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - numpy >=1.23,<3
-  - python >=3.14,<3.15.0a0
-  - python_abi 3.14.* *_cp314
+  - _python_abi3_support 1.*
+  - cpython >=3.10
+  - libopencv 5.0.0 headless_h35a6498_1
+  - numpy >=1.21,<3
+  - python >=3.10
   license: Apache-2.0
   license_family: Apache
   run_exports:
     weak:
-    - py-opencv >=4.13.0,<5.0a0
-  size: 1154736
-  timestamp: 1775917899029
+    - py-opencv >=5.0.0,<6.0a0
+  size: 3836348
+  timestamp: 1782305748169
 - conda: https://conda.anaconda.org/conda-forge/linux-64/pybullet-3.25-py312hf49885f_5.conda
   sha256: 849bbe715c3d3e3c89f19a096d0158ce712022f387829ba222c327c533b747d4
   md5: 82f56eb2ea7b24643993dea9f715b101
@@ -26416,6 +26442,7 @@ packages:
   - numpy >=1.23,<3
   - openexr >=3.4.4,<3.5.0a0
   - qt6-main >=6.10.2,<6.11.0a0
+  - libabseil >=20250512.1,<20250513.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
@@ -33700,6 +33727,19 @@ packages:
     - ampl-asl >=1.0.0,<1.0.1.0a0
   size: 481638
   timestamp: 1732439478905
+- conda: https://conda.anaconda.org/conda-forge/osx-64/aom-3.14.1-pl5321hf898372_2.conda
+  sha256: 292a3e7c196a4cdacba61a45f66fa01ebfdd261f83cb192aa5e2350bfb075386
+  md5: 615a0492c1b36fafa22633f0fd248cd0
+  depends:
+  - __osx >=11.0
+  - libcxx >=21
+  license: BSD-2-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - aom >=3.14.1,<3.15.0a0
+  size: 3154686
+  timestamp: 1787256081029
 - conda: https://conda.anaconda.org/conda-forge/osx-64/aom-3.9.1-hf036a51_0.conda
   sha256: 3032f2f55d6eceb10d53217c2a7f43e1eac83603d91e21ce502e8179e63a75f5
   md5: 3f17bc32cb7fcb2b4bf3d8d37f656eb8
@@ -35370,18 +35410,18 @@ packages:
     - ffmpeg >=8.0.1,<9.0a0
   size: 10608492
   timestamp: 1769714447552
-- conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.1.1-gpl_h367c363_101.conda
-  sha256: a3760380a2c73209f8a1615e25c20fd0aef8f7050dc825ba3fa181a636415e6d
-  md5: c74bc0c841d7fb1594fb99d1f759b047
+- conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.1.2-gpl_h86dc8a2_100.conda
+  sha256: 195d8f45ef941caa6cd2d5b5ea10e4b95e8238228369f041518cd36a2a5ae593
+  md5: 42c18217de9be94f4205ffb70ac07c39
   depends:
   - __osx >=11.0
-  - aom >=3.9.1,<3.10.0a0
+  - aom >=3.14.1,<3.15.0a0
   - bzip2 >=1.0.8,<2.0a0
   - dav1d >=1.2.1,<1.2.2.0a0
-  - fontconfig >=2.18.0,<3.0a0
+  - fontconfig >=2.18.1,<3.0a0
   - fonts-conda-ecosystem
   - gmp >=6.3.0,<7.0a0
-  - harfbuzz >=14.2.0
+  - harfbuzz >=14.2.1
   - lame >=3.100,<3.101.0a0
   - libass >=0.17.4,<0.17.5.0a0
   - libcxx >=19
@@ -35391,20 +35431,20 @@ packages:
   - libiconv >=1.18,<2.0a0
   - libjxl >=0.11,<0.12.0a0
   - liblzma >=5.8.3,<6.0a0
-  - libopenvino >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-batch-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-hetero-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-cpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
+  - libopenvino >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-auto-batch-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-auto-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-hetero-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-intel-cpu-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-ir-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-onnx-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-paddle-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-pytorch-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-tensorflow-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-tensorflow-lite-frontend >=2026.2.0,<2026.2.1.0a0
   - libopus >=1.6.1,<2.0a0
   - libplacebo >=7.360.1,<7.361.0a0
-  - librsvg >=2.62.2,<3.0a0
+  - librsvg >=2.62.3,<3.0a0
   - libvorbis >=1.3.7,<1.4.0a0
   - libvpx >=1.15.2,<1.16.0a0
   - libvulkan-loader >=1.4.341.0,<2.0a0
@@ -35413,7 +35453,7 @@ packages:
   - libxml2-16 >=2.14.6
   - libzlib >=1.3.2,<2.0a0
   - openh264 >=2.6.0,<2.6.1.0a0
-  - openssl >=3.5.6,<4.0a0
+  - openssl >=3.5.7,<4.0a0
   - sdl2 >=2.32.56,<3.0a0
   - shaderc >=2026.2,<2026.3.0a0
   - svt-av1 >=4.0.1,<4.0.2.0a0
@@ -35423,9 +35463,9 @@ packages:
   license_family: GPL
   run_exports:
     weak:
-    - ffmpeg >=8.1.1,<9.0a0
-  size: 11163934
-  timestamp: 1780277616034
+    - ffmpeg >=8.1.2,<9.0a0
+  size: 11167107
+  timestamp: 1781694232046
 - conda: https://conda.anaconda.org/conda-forge/osx-64/flann-1.9.2-h64d8cb7_6.conda
   sha256: 078dcd4af8bbe96c9caa58984f3c32b8d5c615f668ba45a1fe84a0dbc2ea0b7e
   md5: e7352d8bedba35cfa27f07766e9df0f9
@@ -36918,6 +36958,22 @@ packages:
     - libavif16 >=1.4.2,<2.0a0
   size: 133603
   timestamp: 1779847389233
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libavif16-1.4.2-hc8267be_2.conda
+  sha256: 0643acfc99b016bd3cf2c33c3fb7b334a9910d5ce28535e034f053b7a19708ac
+  md5: a78f50fe905d59d1eb962db32366c4f2
+  depends:
+  - __osx >=11.0
+  - svt-av1 >=4.0.1,<4.0.2.0a0
+  - dav1d >=1.2.1,<1.2.2.0a0
+  - rav1e >=0.8.1,<0.9.0a0
+  - aom >=3.14.1,<3.15.0a0
+  license: BSD-2-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libavif16 >=1.4.2,<2.0a0
+  size: 149576
+  timestamp: 1782983905599
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libblas-3.11.0-11_he492b99_openblas.conda
   build_number: 11
   sha256: d5e1a84f24990086f04dcb0155cc0df7a02ea0edae522c1a0dbd4d099c38e398
@@ -39978,6 +40034,7 @@ packages:
   - numpy >=1.23,<3
   - openexr >=3.4.4,<3.5.0a0
   - qt6-main >=6.10.2,<6.11.0a0
+  - libabseil >=20250512.1,<20250513.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
@@ -39985,53 +40042,51 @@ packages:
     - libopencv >=4.13.0,<4.13.1.0a0
   size: 28603459
   timestamp: 1769911588121
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopencv-4.13.0-qt6_py314h07697bd_606.conda
-  sha256: b8b8108981f0a24326623467db6770f469bdff7aa0c00ac7958626ed594f1f14
-  md5: d71925d456b010e0005f95550eca622c
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopencv-5.0.0-headless_h2a86191_0.conda
+  sha256: 5f38a9eb9cac1c040ef2bff3c211f52b8f6c937e029db8977c087aa163c18f05
+  md5: 56b1d42b777053a9d2aabf0cad448ebe
   depends:
   - __osx >=11.0
-  - ffmpeg >=8.0.1,<9.0a0
-  - harfbuzz >=14.1.0
+  - ffmpeg >=8.1.2,<9.0a0
+  - harfbuzz >=14.2.1
   - hdf5 >=1.14.6,<1.14.7.0a0
   - imath >=3.2.2,<3.2.3.0a0
-  - jasper >=4.2.9,<5.0a0
-  - libavif16 >=1.4.1,<2.0a0
+  - libavif16 >=1.4.2,<2.0a0
   - libcblas >=3.9.0,<4.0a0
   - libcxx >=19
-  - libexpat >=2.7.5,<3.0a0
+  - libexpat >=2.8.1,<3.0a0
   - libfreetype >=2.14.3
   - libfreetype6 >=2.14.3
   - libiconv >=1.18,<2.0a0
-  - libjpeg-turbo >=3.1.2,<4.0a0
+  - libjpeg-turbo >=3.1.4.1,<4.0a0
   - libjxl >=0.11,<0.12.0a0
   - liblapack >=3.9.0,<4.0a0
   - liblapacke >=3.9.0,<4.0a0
-  - libopenvino >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-batch-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-hetero-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-cpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  - libpng >=1.6.57,<1.7.0a0
+  - libopenvino >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-auto-batch-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-auto-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-hetero-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-intel-cpu-plugin >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-ir-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-onnx-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-paddle-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-pytorch-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-tensorflow-frontend >=2026.2.0,<2026.2.1.0a0
+  - libopenvino-tensorflow-lite-frontend >=2026.2.0,<2026.2.1.0a0
+  - libpng >=1.6.58,<1.7.0a0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libtiff >=4.7.1,<4.8.0a0
   - libwebp-base >=1.6.0,<2.0a0
   - libzlib >=1.3.2,<2.0a0
-  - numpy >=1.23,<3
-  - openexr >=3.4.9,<3.5.0a0
-  - qt6-main >=6.10.2,<6.11.0a0
+  - openexr >=3.4.13,<3.5.0a0
+  - openjpeg >=2.5.4,<3.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
     weak:
-    - libopencv >=4.13.0,<4.13.1.0a0
-  size: 28590661
-  timestamp: 1775920396976
+    - libopencv >=5.0.0,<5.0.1.0a0
+  size: 31675488
+  timestamp: 1782136023640
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopentelemetry-cpp-1.27.0-h7a0a166_0.conda
   sha256: 5ba2acb247c3f967c72391a912bcb4fd697de27c3e5033c6e5fa83797a4d14f2
   md5: 2b6d466bf0d5c0fba290e168eae7ac4a
@@ -40075,9 +40130,9 @@ packages:
     - libopenvino >=2025.4.1,<2025.4.2.0a0
   size: 4860983
   timestamp: 1769896651780
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-2026.0.0-hb00a3bc_1.conda
-  sha256: 5b7438c6e51cfda96081777fa9eeb912e1cfa8ae347805623ae1fe33c8283b09
-  md5: b9aab9740eb48d15958db3afe7e0b527
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-2026.2.0-hb00a3bc_0.conda
+  sha256: 910d87ffe9bdd9b94a8926a7f3b56631f710679cc00c65d53c5a05526a6f194a
+  md5: 82964c4fee73b0c97bd89784a0b4ed6a
   depends:
   - __osx >=11.0
   - libcxx >=19
@@ -40087,9 +40142,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino >=2026.0.0,<2026.0.1.0a0
-  size: 4897830
-  timestamp: 1772720560472
+    - libopenvino >=2026.2.0,<2026.2.1.0a0
+  size: 5101816
+  timestamp: 1780332644121
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-batch-plugin-2025.4.1-hb282e6e_1.conda
   sha256: 5449aa8ae11f6ec006d2bb04f0be796493bfad53a40848b2aa38931ee8ebf35a
   md5: 4b7eef81f1c9940598fdd97eb63fb656
@@ -40101,19 +40156,19 @@ packages:
   run_exports: {}
   size: 107509
   timestamp: 1769896701588
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-batch-plugin-2026.0.0-hb282e6e_1.conda
-  sha256: 74449b53eddf09e3f5ac77d0d63c295408693eb35c2f3f06497739228c6fd43e
-  md5: 41c5daada9baea67de876af759f56935
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-batch-plugin-2026.2.0-hb282e6e_0.conda
+  sha256: 27dcacb843d92f0399c36b6b78a731914a3f6f2ae2387a94ecbcfb447ef58a86
+  md5: 16a6c14fb0ad0098c1b2ccd79e4f2b44
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - tbb >=2022.3.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 107335
-  timestamp: 1772720630310
+  size: 108599
+  timestamp: 1780332719948
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-plugin-2025.4.1-hb282e6e_1.conda
   sha256: 23b2264b21426be6bc369087cf6478a268446f1641e366b1bed6e2a70c2c72c5
   md5: da4b188c283de921aea3526eb46ec865
@@ -40125,19 +40180,19 @@ packages:
   run_exports: {}
   size: 221285
   timestamp: 1769896735253
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-plugin-2026.0.0-hb282e6e_1.conda
-  sha256: 7f6d0e5c59355d26349bcda3d6f93e87d80c4558c8d3a250c46828043be7d142
-  md5: 9f89a4401e096a68ec9b26e34db145d1
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-auto-plugin-2026.2.0-hb282e6e_0.conda
+  sha256: b288b2f5ccb0f0120fe0f71d970fdeeeaddb6903eabf15ec3ac684671e57b776
+  md5: 42e71b1f951633069d8467bb0bf72a4c
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - tbb >=2022.3.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 217710
-  timestamp: 1772720676953
+  size: 218968
+  timestamp: 1780332763007
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-hetero-plugin-2025.4.1-hdd33d0b_1.conda
   sha256: 4de7bb506c7307aa6c063641fa81c3c7da23d51cf7d27ced29efd39c01d2c7ed
   md5: bcd070ec66b245a5c4dacd2673ab1c5c
@@ -40149,19 +40204,19 @@ packages:
   run_exports: {}
   size: 192651
   timestamp: 1769896769963
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-hetero-plugin-2026.0.0-hdd33d0b_1.conda
-  sha256: 80f35bd1d5bb1e5576d21033dc45fd9bb4851b3c83a6fd038513e5ae2f5f9aea
-  md5: f105028881f4f2c4609b5f045ba4e368
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-hetero-plugin-2026.2.0-hdd33d0b_0.conda
+  sha256: f082af325d43fc4a1a25d12bf2f802a3b268eb4d0dfe40d52b6018e51c40aad5
+  md5: e69da40ea7bf583f3f98e35d19c5d2cb
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - pugixml >=1.15,<1.16.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 192441
-  timestamp: 1772720730603
+  size: 194780
+  timestamp: 1780332802230
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-intel-cpu-plugin-2025.4.1-hb00a3bc_1.conda
   sha256: bb5418d1e2635025194c38c96813191cf37e786d0562718dbc4f17bc91463f1a
   md5: 44db9fa622e387b6f89efc711ac12491
@@ -40174,20 +40229,20 @@ packages:
   run_exports: {}
   size: 11411802
   timestamp: 1769896810483
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-intel-cpu-plugin-2026.0.0-hb00a3bc_1.conda
-  sha256: 50a2239be28a1d25b2bfdb9db8544af7757ac5a7bfb03237e182a433540a47ac
-  md5: 7b2b1a07ed63c3be4c57f674b69e0dfb
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-intel-cpu-plugin-2026.2.0-hb00a3bc_0.conda
+  sha256: 2406d697e4871997d082d352ee2c0286b163840fff9e5d2dfb63069f2811199f
+  md5: 434f1b8e48888f72b1dd8a15dd65eeb4
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - pugixml >=1.15,<1.16.0a0
   - tbb >=2022.3.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 11652178
-  timestamp: 1772720779038
+  size: 12235106
+  timestamp: 1780332866907
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-ir-frontend-2025.4.1-hdd33d0b_1.conda
   sha256: d71825d692a647a13fd414fa241e87f1576e52b97ac86e00d62e98207af2c787
   md5: 7a4c3a20abd5534ce8cb6f21c7999bb5
@@ -40201,21 +40256,21 @@ packages:
     - libopenvino-ir-frontend >=2025.4.1,<2025.4.2.0a0
   size: 188865
   timestamp: 1769896896591
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-ir-frontend-2026.0.0-hdd33d0b_1.conda
-  sha256: 3a11682b364affb7c9ef6d12834b58a5ca3062ab685667382273770a03a29e07
-  md5: 056aa7e551ae62a8a8f2ee213e8be10a
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-ir-frontend-2026.2.0-hdd33d0b_0.conda
+  sha256: 56ffc71e5cf2c4ab53feb54f68bd7960bf2c90054595b49a10350c6eb209e1a9
+  md5: 5887de7343078edc095e17f41c428ecc
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - pugixml >=1.15,<1.16.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 183235
-  timestamp: 1772720913359
+    - libopenvino-ir-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 191207
+  timestamp: 1780333043171
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-onnx-frontend-2025.4.1-h1991aa5_1.conda
   sha256: 6181fabb1f9e4d443668f3994338a39c26f2b1246b41f1de1226dd53b58efa72
   md5: 6dd8f56f424b8b2b207f71d1de359e18
@@ -40231,23 +40286,23 @@ packages:
     - libopenvino-onnx-frontend >=2025.4.1,<2025.4.2.0a0
   size: 1482577
   timestamp: 1769896933800
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-onnx-frontend-2026.0.0-h4178b9d_1.conda
-  sha256: 1ad9ceacfe4bb1b33ef5b233c68b445d00052972c5798a21576d29f76aa5cb4b
-  md5: f6ad2f8906cb1708c77eb4548ac7a31d
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-onnx-frontend-2026.2.0-h4178b9d_0.conda
+  sha256: f16634526ca43348d16b3d9039ab9d91c989eb74922b5677bb72efe557650135
+  md5: da4470d40a808a9a7c8cf82034a9caf1
   depends:
   - __osx >=11.0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 1494216
-  timestamp: 1772720964125
+    - libopenvino-onnx-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 1554713
+  timestamp: 1780333095780
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-paddle-frontend-2025.4.1-h1991aa5_1.conda
   sha256: e427337f68039464f99d69ab72865876ee1d2ce536a80f627448e3afd42f2bc4
   md5: 21a184e386b303c7267f3d8c0dee7013
@@ -40263,23 +40318,23 @@ packages:
     - libopenvino-paddle-frontend >=2025.4.1,<2025.4.2.0a0
   size: 468662
   timestamp: 1769896971423
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-paddle-frontend-2026.0.0-h4178b9d_1.conda
-  sha256: 7156655d855ea7c2a58fbfa8fe691cf9dcca546027fec360d8f9651ad15aa393
-  md5: 0d4afaa4358f5184a96a1e3a3ff4963d
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-paddle-frontend-2026.2.0-h4178b9d_0.conda
+  sha256: 6f43475912d7034bcee8d319b6dc8f4b4899d9f641695bbc61afda9fd9dabe8b
+  md5: 51804bb0ee987070d207c6f318c6effe
   depends:
   - __osx >=11.0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 447981
-  timestamp: 1772721011379
+    - libopenvino-paddle-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 457867
+  timestamp: 1780333139558
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-pytorch-frontend-2025.4.1-hcc62823_1.conda
   sha256: d1029aff4015f2a6f84c9b5e4e44c62a55b26edfeed26875730097a72a7973dc
   md5: cf212d08e2e23f41e9b777ecab7714c9
@@ -40292,20 +40347,20 @@ packages:
     - libopenvino-pytorch-frontend >=2025.4.1,<2025.4.2.0a0
   size: 865455
   timestamp: 1769897006516
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-pytorch-frontend-2026.0.0-hcc62823_1.conda
-  sha256: b2488eb49b1b33bbe2a2ae4b544f4e816564ace190b15d69f81e47ed9c476591
-  md5: a964a2ca66287fa7fb95a7c186f2097f
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-pytorch-frontend-2026.2.0-hcc62823_0.conda
+  sha256: 98642092a35eeebeab897504e6ecaf372ba8af537845f3fd8244d501b7687272
+  md5: d940f44d1dfff62d15d41e40bddf6928
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 849999
-  timestamp: 1772721055081
+    - libopenvino-pytorch-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 880562
+  timestamp: 1780333172863
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-frontend-2025.4.1-h94fb4c8_1.conda
   sha256: 39374d1265f55b598e105c86dd75601766010815c59238774fa35eb797f71d62
   md5: 9fa91a603a3173f88c03ff0662a32179
@@ -40322,24 +40377,24 @@ packages:
     - libopenvino-tensorflow-frontend >=2025.4.1,<2025.4.2.0a0
   size: 988557
   timestamp: 1769897043673
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-frontend-2026.0.0-hc17a88c_1.conda
-  sha256: 195cc0ffc34f4f5d1d0d05c52c312755224b068b3103bef728a50f50573dee26
-  md5: 2969c2a8aa6d3f21365e1d07eb5423fe
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-frontend-2026.2.0-hc17a88c_0.conda
+  sha256: 2f33c40ee4b53ceab834b9ef857337badd4144a427367551576be48d6f14eec8
+  md5: 73d76037c55cccc03319d6dd5859cf45
   depends:
   - __osx >=11.0
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - snappy >=1.2.2,<1.3.0a0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 960235
-  timestamp: 1772721102522
+    - libopenvino-tensorflow-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 979707
+  timestamp: 1780333211760
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-lite-frontend-2025.4.1-hcc62823_1.conda
   sha256: 306b40e671002bfdbb6ed0db20750d4475f3bb881fee5448e2dcdc4958afb4bf
   md5: bba98668340b538d95750ad8dcbbcfea
@@ -40352,20 +40407,20 @@ packages:
     - libopenvino-tensorflow-lite-frontend >=2025.4.1,<2025.4.2.0a0
   size: 392208
   timestamp: 1769897080138
-- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hcc62823_1.conda
-  sha256: 53a85cb10d8add9072b8a38d8cb299a0c2cbc452aba4be16099d33cf8bef5570
-  md5: 707bd420c9403f75579fb3b67fa77d28
+- conda: https://conda.anaconda.org/conda-forge/osx-64/libopenvino-tensorflow-lite-frontend-2026.2.0-hcc62823_0.conda
+  sha256: b2b2b815bee4ce9c03ff8207f1333e32f1c8a59419e16cc46ce1ba79725a28d9
+  md5: d049969794b51d9475da6036df2fcdac
   depends:
   - __osx >=11.0
   - libcxx >=19
-  - libopenvino 2026.0.0 hb00a3bc_1
+  - libopenvino 2026.2.0 hb00a3bc_0
   license: Apache-2.0
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 376127
-  timestamp: 1772721164591
+    - libopenvino-tensorflow-lite-frontend >=2026.2.0,<2026.2.1.0a0
+  size: 412650
+  timestamp: 1780333251015
 - conda: https://conda.anaconda.org/conda-forge/osx-64/libopus-1.6.1-had63097_1.conda
   sha256: 5513f55c05a5ce39f6babbb56100eb05f23ccdedbad4707bf74a3f3a5125cdd6
   md5: 640888207b191577ba6088fc1b0a4b05
@@ -41995,20 +42050,18 @@ packages:
   run_exports: {}
   size: 27779
   timestamp: 1769911724391
-- conda: https://conda.anaconda.org/conda-forge/osx-64/opencv-4.13.0-qt6_py314h76723b7_606.conda
-  sha256: 88f9f83b39e14215a0ec57db6bb4caafd1c0457aa24aaad3b2a43c1d08997eaf
-  md5: 49f68cf1aad5217fc55bf7f1c07798bb
+- conda: https://conda.anaconda.org/conda-forge/osx-64/opencv-5.0.0-headless_hce3425a_0.conda
+  noarch: python
+  sha256: 20c5e6fe9f2501c39336291d15ff50e777ac1c7e3fc3fe31d49b45edc44f26bb
+  md5: ce4edca07cc1385fc3ae38a0f7d34d39
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h07697bd_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - py-opencv 4.13.0 qt6_py314h4ab059d_606
-  - python_abi 3.14.* *_cp314
+  - libopencv 5.0.0 headless_h2a86191_0
+  - py-opencv 5.0.0 headless_h1d18f3f_0
   license: Apache-2.0
   license_family: Apache
   run_exports: {}
-  size: 28722
-  timestamp: 1775920627279
+  size: 49292
+  timestamp: 1782136141492
 - conda: https://conda.anaconda.org/conda-forge/osx-64/openexr-3.4.15-ha5ed679_0.conda
   sha256: 8c17544b2de5605f846ddb713def1abd0694509e626b9c675b1f2294f4bccc58
   md5: e6b5511dbda8e2e60a192e3e898edc24
@@ -42612,23 +42665,23 @@ packages:
     - py-opencv >=4.13.0,<5.0a0
   size: 1154633
   timestamp: 1769911695331
-- conda: https://conda.anaconda.org/conda-forge/osx-64/py-opencv-4.13.0-qt6_py314h4ab059d_606.conda
-  sha256: c32548ba06f83de04df810bb427b825b3d67a713251433274fab82ab40fc292e
-  md5: 6f93287f59b0ee03754fc359e2bf2b23
+- conda: https://conda.anaconda.org/conda-forge/osx-64/py-opencv-5.0.0-headless_h1d18f3f_0.conda
+  noarch: python
+  sha256: 1771ea7eefc123b76750cee701736ccf05298801ff24f8ade84fea8d3be6c845
+  md5: b99b9e4be767ff9bb247dcfc8a899fcf
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h07697bd_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - numpy >=1.23,<3
-  - python >=3.14,<3.15.0a0
-  - python_abi 3.14.* *_cp314
+  - _python_abi3_support 1.*
+  - cpython >=3.10
+  - libopencv 5.0.0 headless_h2a86191_0
+  - numpy >=1.21,<3
+  - python >=3.10
   license: Apache-2.0
   license_family: Apache
   run_exports:
     weak:
-    - py-opencv >=4.13.0,<5.0a0
-  size: 1155024
-  timestamp: 1775920585021
+    - py-opencv >=5.0.0,<6.0a0
+  size: 3357220
+  timestamp: 1782136133009
 - conda: https://conda.anaconda.org/conda-forge/osx-64/pybullet-3.25-py312hd3a3666_5.conda
   sha256: c2c48db66fd2ee4500866aca2501e6bec5978424569bf10b2498afa575336c74
   md5: 09efe1823c3c685fe8beaa58096c6b16
@@ -50882,6 +50935,7 @@ packages:
   - numpy >=1.23,<3
   - openexr >=3.4.4,<3.5.0a0
   - qt6-main >=6.10.2,<6.11.0a0
+  - libabseil >=20250512.1,<20250513.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
@@ -61144,6 +61198,7 @@ packages:
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
+  - libabseil >=20250512.1,<20250513.0a0
   license: Apache-2.0
   license_family: Apache
   run_exports:
@@ -61151,44 +61206,42 @@ packages:
     - libopencv >=4.13.0,<4.13.1.0a0
   size: 35056419
   timestamp: 1769913686903
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopencv-4.13.0-qt6_py314h6d5cc6a_606.conda
-  sha256: 8759b9602e4ef8d7f1a790c53605979115c44dc0636ae00f71f51e022cbcd315
-  md5: a8ba8c5c82904ff1678898fcddb59179
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopencv-5.0.0-headless_h85f379c_1.conda
+  sha256: c418d629471eca0a251404244593fbd2e6166d2125dcdca5a2bf7f7407657640
+  md5: 55881c51ed42e2c4a541afad2a1361ba
   depends:
-  - ffmpeg >=8.0.1,<9.0a0
-  - harfbuzz >=14.1.0
+  - ffmpeg >=8.1.2,<9.0a0
+  - harfbuzz >=14.2.1
   - hdf5 >=1.14.6,<1.14.7.0a0
   - imath >=3.2.2,<3.2.3.0a0
-  - jasper >=4.2.9,<5.0a0
-  - libavif16 >=1.4.1,<2.0a0
+  - libavif16 >=1.4.2,<2.0a0
   - libcblas >=3.9.0,<4.0a0
-  - libexpat >=2.7.5,<3.0a0
+  - libexpat >=2.8.1,<3.0a0
   - libfreetype >=2.14.3
   - libfreetype6 >=2.14.3
-  - libjpeg-turbo >=3.1.2,<4.0a0
+  - libjpeg-turbo >=3.1.4.1,<4.0a0
   - libjxl >=0.11,<0.12.0a0
   - liblapack >=3.9.0,<4.0a0
   - liblapacke >=3.9.0,<4.0a0
-  - libopenvino >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-batch-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-auto-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-hetero-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-cpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-intel-gpu-plugin >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  - libpng >=1.6.57,<1.7.0a0
+  - libopenvino >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-batch-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-auto-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-hetero-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-cpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-intel-gpu-plugin >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-ir-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-onnx-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-paddle-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-pytorch-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-frontend >=2026.2.1,<2026.2.2.0a0
+  - libopenvino-tensorflow-lite-frontend >=2026.2.1,<2026.2.2.0a0
+  - libpng >=1.6.58,<1.7.0a0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - libtiff >=4.7.1,<4.8.0a0
   - libwebp-base >=1.6.0,<2.0a0
   - libzlib >=1.3.2,<2.0a0
-  - numpy >=1.23,<3
-  - openexr >=3.4.9,<3.5.0a0
-  - qt6-main >=6.10.2,<6.11.0a0
+  - openexr >=3.4.13,<3.5.0a0
+  - openjpeg >=2.5.4,<3.0a0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
@@ -61196,9 +61249,9 @@ packages:
   license_family: Apache
   run_exports:
     weak:
-    - libopencv >=4.13.0,<4.13.1.0a0
-  size: 35020078
-  timestamp: 1775921337610
+    - libopencv >=5.0.0,<5.0.1.0a0
+  size: 36653400
+  timestamp: 1782308886523
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopentelemetry-cpp-1.27.0-hc88f397_0.conda
   sha256: 61779880ca16472beb82806497d8806d8ebfb0d2f76b6dfdf8199b3318e172dd
   md5: 23ccf8e4734ffa194b2c3b318c0b3e8f
@@ -61243,12 +61296,12 @@ packages:
     - libopenvino >=2025.4.1,<2025.4.2.0a0
   size: 3716741
   timestamp: 1769894999172
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-2026.0.0-h21f3657_1.conda
-  sha256: 9e29a1ef1b23a1e930b6fabae5a16677d54c06221035563ea2a6daf911f5c5bc
-  md5: a0cb7bc30eae27c953ff3cdc7578f2cb
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-2026.2.1-h2f25fdd_0.conda
+  sha256: 8c21fa8406f5a5350d276d14b048fa5ef387fdd497efb9d038fb8d9c1f63b9c0
+  md5: 651b6d199f4d1d5098acf60dda4a0279
   depends:
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
@@ -61256,9 +61309,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino >=2026.0.0,<2026.0.1.0a0
-  size: 3769040
-  timestamp: 1772717972746
+    - libopenvino >=2026.2.1,<2026.2.2.0a0
+  size: 3931907
+  timestamp: 1781861892050
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-batch-plugin-2025.4.1-hd058e20_1.conda
   sha256: 8709b9039e5c5c4f7e1faa1638e4d2fd390e1b9d1775d6333aab58bad5950f58
   md5: c2775453418b56e3500f42942e90a19b
@@ -61271,20 +61324,20 @@ packages:
   run_exports: {}
   size: 102428
   timestamp: 1769895047253
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-batch-plugin-2026.0.0-hd058e20_1.conda
-  sha256: c05d23aeffadcf99132ef7d960d13ac69b502be98b089001df6d65bae9b6ef7b
-  md5: fb826dd0c840bb47f914d95981d7322c
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-batch-plugin-2026.2.1-hd74cc32_0.conda
+  sha256: 8e8a058b103b0938d385e04491ead81c23c218bdcd6e8f6301c4c2c46eccc66a
+  md5: 6e19b94c5d38c025a39ba9994a147ddd
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
-  - tbb >=2022.3.0
+  - libopenvino 2026.2.1 h2f25fdd_0
+  - tbb >=2023.0.0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 101788
-  timestamp: 1772718017350
+  size: 103345
+  timestamp: 1781861917457
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-plugin-2025.4.1-hd058e20_1.conda
   sha256: b650cffe428d4563fa958cd1b4bb2461d4d8f2cd103ff31c630fba570c04557a
   md5: 13ca7bd19509d16d3a3a31a49844d257
@@ -61297,20 +61350,20 @@ packages:
   run_exports: {}
   size: 198203
   timestamp: 1769895088530
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-plugin-2026.0.0-hd058e20_1.conda
-  sha256: 38b88aaed1e64987304591a55578dc619a2a057a81a45b9d678a0054f43e10c3
-  md5: 161e08efb4aeca693866608d552856ad
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-auto-plugin-2026.2.1-hd74cc32_0.conda
+  sha256: 22f939193acf3a7fb2a8bb139ba83c16c18849909c099022c31e70f731d73076
+  md5: e20f0e71eda13f057fe7cbbea7a9dbfb
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
-  - tbb >=2022.3.0
+  - libopenvino 2026.2.1 h2f25fdd_0
+  - tbb >=2023.0.0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 200990
-  timestamp: 1772718058163
+  size: 204156
+  timestamp: 1781861935990
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-hetero-plugin-2025.4.1-hc39e7c6_1.conda
   sha256: 847c40462850a4f5e87c13c07e67cfe4f5ab23938880f9d19341edcd551c5029
   md5: 513955fb696213e4c4eb8dd17764b886
@@ -61323,11 +61376,11 @@ packages:
   run_exports: {}
   size: 171724
   timestamp: 1769895131278
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-hetero-plugin-2026.0.0-hc39e7c6_1.conda
-  sha256: 302a92051a56dcfa479376e17df132972dea17e2be8372810aca5865190ab42f
-  md5: 1af96eb3b6ebd3975e70a43257c70e63
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-hetero-plugin-2026.2.1-hc39e7c6_0.conda
+  sha256: 902a97d762eaafe6d346812ee0ec781d84ebc059dadd70adab1c0238bcf47e44
+  md5: 512cdbdfba47cb6792ab78e40ee43b1e
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - pugixml >=1.15,<1.16.0a0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
@@ -61335,8 +61388,8 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 171176
-  timestamp: 1772718098508
+  size: 175077
+  timestamp: 1781861956741
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-cpu-plugin-2025.4.1-h21f3657_1.conda
   sha256: 582f0526474a810f1f6db9f33e4d203f9d204573fc4e0e95622b674ef035861d
   md5: 8a611dfee3d7b89c1fe0c6ebf862ae6f
@@ -61350,21 +61403,21 @@ packages:
   run_exports: {}
   size: 8195738
   timestamp: 1769895172828
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-cpu-plugin-2026.0.0-h21f3657_1.conda
-  sha256: e9e03a57d41bde308f7acbca40ad6c55816ca87d19089c930778cf7cacd75ca3
-  md5: 194ee543de611e5efd759230a8d448fb
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-cpu-plugin-2026.2.1-h2f25fdd_0.conda
+  sha256: 6cec4c3d287cf96a85d1ffd29ee6b5b6d3197a03b41be9a0087e4e61325a13e9
+  md5: 64c3b900c31ba4f40b691899f22b42c2
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 8323587
-  timestamp: 1772718138194
+  size: 8537208
+  timestamp: 1781861975836
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-gpu-plugin-2025.4.1-h21f3657_1.conda
   sha256: 97130a85ce4df91d0a5eab91438b684b74c06b57a91637769a5f2bd84cdfae4b
   md5: 90f540d0c68afad9b7a1d89691c22278
@@ -61379,22 +61432,22 @@ packages:
   run_exports: {}
   size: 8518085
   timestamp: 1769895232653
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-gpu-plugin-2026.0.0-h21f3657_1.conda
-  sha256: 6dae699481760b02b966c3ae397e4da0634099a79bc1ea697a2a37a5dba25a02
-  md5: 1a91d3672090c8d777f0ad96a15d37ec
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-intel-gpu-plugin-2026.2.1-h2f25fdd_0.conda
+  sha256: ddf9e475b5c077e4339420fdb0a19cb1c9991b350def544806206abf9a9b5400
+  md5: ba47c13c8dd67073d3d594ac897480b1
   depends:
   - khronos-opencl-icd-loader >=2024.10.24
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - pugixml >=1.15,<1.16.0a0
-  - tbb >=2022.3.0
+  - tbb >=2023.0.0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 8538142
-  timestamp: 1772718197429
+  size: 9010324
+  timestamp: 1781862015823
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-ir-frontend-2025.4.1-hc39e7c6_1.conda
   sha256: 66d9d0c4feebae37fd417f3c5c91ccb66b32e629639e218bf9a6e983d35bb168
   md5: 54e58dfd8abb3bcd94c215f280bbdeb9
@@ -61409,11 +61462,11 @@ packages:
     - libopenvino-ir-frontend >=2025.4.1,<2025.4.2.0a0
   size: 166722
   timestamp: 1769895292223
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-ir-frontend-2026.0.0-hc39e7c6_1.conda
-  sha256: b8c31f5a86530c116517d0dd614f9675e09a654a06c5a58f9b0ef86ef7035df1
-  md5: 48d74c7470c1df7745be192e2f4023f7
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-ir-frontend-2026.2.1-hc39e7c6_0.conda
+  sha256: ad0c3fa07f34266d71023b81b408688fa43082f13fdeca5a6bf6cd695ee12694
+  md5: b2136e3370e716ddfc9e6898784b4310
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - pugixml >=1.15,<1.16.0a0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
@@ -61422,9 +61475,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-ir-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 167393
-  timestamp: 1772718254332
+    - libopenvino-ir-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 174340
+  timestamp: 1781862056012
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-onnx-frontend-2025.4.1-hee3bb10_1.conda
   sha256: e5a508b60b88071859a906875463ccd177426181ff552a25dbfdd1c6b3a44a42
   md5: de8b13bb16a89e53ba75656bf445ce8a
@@ -61441,13 +61494,13 @@ packages:
     - libopenvino-onnx-frontend >=2025.4.1,<2025.4.2.0a0
   size: 1140317
   timestamp: 1769895336263
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-onnx-frontend-2026.0.0-h6c1d531_1.conda
-  sha256: 31e8824a79fabb43cd9284fcdfd1876a0d9cf1356ee933f7c6827513a275124e
-  md5: 5efacc375456b5b3491c0ba485003fe7
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-onnx-frontend-2026.2.1-h6c1d531_0.conda
+  sha256: 15658bfb492c755f9a6c4be6c22dc4e357dbf484f98841b5ef11b8ea2ee9b857
+  md5: ff8ebfa57e26764a5d945d9d07b3d16c
   depends:
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
@@ -61456,9 +61509,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-onnx-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 1164707
-  timestamp: 1772718296219
+    - libopenvino-onnx-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 1225851
+  timestamp: 1781862077951
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-paddle-frontend-2025.4.1-hee3bb10_1.conda
   sha256: 31b8478703fbbcc8e68c5848fc960d16b8fc548ebc7ac4f792507745d036e693
   md5: 82522f1b27b3143739af29add6dc4439
@@ -61475,13 +61528,13 @@ packages:
     - libopenvino-paddle-frontend >=2025.4.1,<2025.4.2.0a0
   size: 429447
   timestamp: 1769895382077
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-paddle-frontend-2026.0.0-h6c1d531_1.conda
-  sha256: ec6538ac609f8068bdd1e8741ed008287bf2d4587decc8240b3e5a6387f63206
-  md5: fd155b2a781d12c1d4f9b8becfc83990
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-paddle-frontend-2026.2.1-h6c1d531_0.conda
+  sha256: 44bda5f1fd41e54beed30f0eda2a56cbc71d7a4e17d96bc49f4fded03e9e743d
+  md5: 5d46cd825e3984d3ecefd776493da494
   depends:
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
@@ -61490,9 +61543,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-paddle-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 424027
-  timestamp: 1772718339610
+    - libopenvino-paddle-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 423372
+  timestamp: 1781862100031
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-pytorch-frontend-2025.4.1-hac47afa_1.conda
   sha256: 4b5026f3bcceb06d67462c198fc8ba17fe0321e316170580b16c58280d799728
   md5: d644307c1b2c8b1273837c667fb8fabd
@@ -61506,11 +61559,11 @@ packages:
     - libopenvino-pytorch-frontend >=2025.4.1,<2025.4.2.0a0
   size: 712482
   timestamp: 1769895423898
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-pytorch-frontend-2026.0.0-hac47afa_1.conda
-  sha256: 62cf62ce84447c0975a1193407a40bd1a8f7bee6ac8c957132c63e8831a218ab
-  md5: 3645f1ee889ade87d39eb534b5f75487
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-pytorch-frontend-2026.2.1-hac47afa_0.conda
+  sha256: cd776725442725b846419e73f97ea29530038b2fb3c5ba9b65bdba0706ee6bd3
+  md5: 8ef4a1bbf1516da0475a262b138c858e
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
@@ -61518,9 +61571,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-pytorch-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 704254
-  timestamp: 1772718380420
+    - libopenvino-pytorch-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 726764
+  timestamp: 1781862120923
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-frontend-2025.4.1-h293fe96_1.conda
   sha256: e1572dbbad54940bfd0cc037bdde1e34443c4d8cd89ab42132cb745a594de539
   md5: 6504934be4d26997406ae2d5fb9393f0
@@ -61538,13 +61591,13 @@ packages:
     - libopenvino-tensorflow-frontend >=2025.4.1,<2025.4.2.0a0
   size: 860729
   timestamp: 1769895470865
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-frontend-2026.0.0-hd197250_1.conda
-  sha256: ca68e353f9ba3e320fea4e6e6b64c9f99c70a74f2e6a1e3a7198b33e168a49d2
-  md5: 40d47be897e4482aa9068c69cf963929
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-frontend-2026.2.1-hd197250_0.conda
+  sha256: 8e344d6dc5a83ecf335dd5ab3e3ef1c6062a9cea7656c5de59381eef52208cf7
+  md5: 48e8812bea2d108ef1833af7a15a43e2
   depends:
   - libabseil * cxx17*
   - libabseil >=20260107.1,<20260108.0a0
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - libprotobuf >=6.33.5,<6.33.6.0a0
   - snappy >=1.2.2,<1.3.0a0
   - ucrt >=10.0.20348.0
@@ -61554,9 +61607,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 845067
-  timestamp: 1772718423433
+    - libopenvino-tensorflow-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 855819
+  timestamp: 1781862143580
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-lite-frontend-2025.4.1-hac47afa_1.conda
   sha256: f5d68c4a548a26219c4ab4cb37c42242c4ffb310c32c657af851a0fbdc98f1c8
   md5: dbf58cc99f5f4d40bf443c27f1920639
@@ -61570,11 +61623,11 @@ packages:
     - libopenvino-tensorflow-lite-frontend >=2025.4.1,<2025.4.2.0a0
   size: 338634
   timestamp: 1769895512956
-- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-lite-frontend-2026.0.0-hac47afa_1.conda
-  sha256: 8ff2cb4ab324a8d8a4fce299746d6492bbe9ce4cf331995cba62bc3af0d30666
-  md5: 3ae74117a4445a2c69a64a0abd0291f9
+- conda: https://conda.anaconda.org/conda-forge/win-64/libopenvino-tensorflow-lite-frontend-2026.2.1-hac47afa_0.conda
+  sha256: 178e3ec1f622fbd5288e28b41e16656e188c79c009114895fdf6a89c24c020ee
+  md5: 76f56d4b65b11074cfee011284610dd8
   depends:
-  - libopenvino 2026.0.0 h21f3657_1
+  - libopenvino 2026.2.1 h2f25fdd_0
   - ucrt >=10.0.20348.0
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35208
@@ -61582,9 +61635,9 @@ packages:
   license_family: APACHE
   run_exports:
     weak:
-    - libopenvino-tensorflow-lite-frontend >=2026.0.0,<2026.0.1.0a0
-  size: 331005
-  timestamp: 1772718463199
+    - libopenvino-tensorflow-lite-frontend >=2026.2.1,<2026.2.2.0a0
+  size: 348444
+  timestamp: 1781862163238
 - conda: https://conda.anaconda.org/conda-forge/win-64/libopus-1.6.1-h6a83c73_1.conda
   sha256: 0ca8a5f9c6505344d3c57068b50d2cfffe497e3ce1aa697deb46d8ab502d3cfa
   md5: 4879aae1cb275721f9f9429db296b250
@@ -63246,20 +63299,18 @@ packages:
   run_exports: {}
   size: 28095
   timestamp: 1769913811121
-- conda: https://conda.anaconda.org/conda-forge/win-64/opencv-4.13.0-qt6_py314h1ec23c5_606.conda
-  sha256: d7ce232023489677a42fe1a044a319d87777be42feb57d9e45d842f346a76743
-  md5: a99cb52de2b194f89b2a41610bad2512
+- conda: https://conda.anaconda.org/conda-forge/win-64/opencv-5.0.0-headless_h411e174_1.conda
+  noarch: python
+  sha256: 0afcd15674c223757a53a83ab929054fc308cc67d525dfc57d3a6511c3cce2e3
+  md5: f0ad17adb82b5567efc646a465896891
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h6d5cc6a_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - py-opencv 4.13.0 qt6_py314h28b45be_606
-  - python_abi 3.14.* *_cp314
+  - libopencv 5.0.0 headless_h85f379c_1
+  - py-opencv 5.0.0 headless_h6c993bd_1
   license: Apache-2.0
   license_family: Apache
   run_exports: {}
-  size: 28741
-  timestamp: 1775921496019
+  size: 49382
+  timestamp: 1782309221371
 - conda: https://conda.anaconda.org/conda-forge/win-64/openexr-3.4.15-hea798b2_0.conda
   sha256: bdfba4f17815c7a27d02a9a90a753909f59dbd3ca9093ab134978ae7ed531b33
   md5: d31cfe43dd81f0c3bf053c024159cdb9
@@ -63906,23 +63957,23 @@ packages:
     - py-opencv >=4.13.0,<5.0a0
   size: 1154763
   timestamp: 1769913789290
-- conda: https://conda.anaconda.org/conda-forge/win-64/py-opencv-4.13.0-qt6_py314h28b45be_606.conda
-  sha256: 2954b509b52edbd14832ebf348f15895ddcc54f8f99c3f5ede76f71d6dc2f456
-  md5: 31b6b38e69b03668d8b0970711a0405f
+- conda: https://conda.anaconda.org/conda-forge/win-64/py-opencv-5.0.0-headless_h6c993bd_1.conda
+  noarch: python
+  sha256: dacc2711fcee67af33d8d86bf0ef02765af138c1dce3a5e9f3143491ff8287f7
+  md5: 63bb37e66c6fb8abce6aad02cdf2af89
   depends:
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libopencv 4.13.0 qt6_py314h6d5cc6a_606
-  - libprotobuf >=6.33.5,<6.33.6.0a0
-  - numpy >=1.23,<3
-  - python >=3.14,<3.15.0a0
-  - python_abi 3.14.* *_cp314
+  - _python_abi3_support 1.*
+  - cpython >=3.10
+  - libopencv 5.0.0 headless_h85f379c_1
+  - numpy >=1.21,<3
+  - python >=3.10
   license: Apache-2.0
   license_family: Apache
   run_exports:
     weak:
-    - py-opencv >=4.13.0,<5.0a0
-  size: 1155455
-  timestamp: 1775921472108
+    - py-opencv >=5.0.0,<6.0a0
+  size: 3050833
+  timestamp: 1782309214696
 - conda: https://conda.anaconda.org/conda-forge/win-64/pybullet-3.25-py312h3d6c809_5.conda
   sha256: 0373f265eae27e4927775bce17641720d209623020af0eb230f409a469f65ba2
   md5: b9720678a55505d5518d4278162c49f9
