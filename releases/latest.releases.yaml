@@ -70,7 +70,7 @@ repositories:
   iDynTree:
     type: git
     url: https://github.com/gbionics/idyntree.git
-    version: v15.1.0
+    version: v15.2.1
   BlockFactory:
     type: git
     url: https://github.com/robotology/blockfactory.git
@@ -122,7 +122,7 @@ repositories:
   icub-firmware-models:
     type: git
     url: https://github.com/robotology/icub-firmware-models.git
-    version: v1.46.0
+    version: v1.47.0
   yarp-device-xsensmt:
     type: git
     url: https://github.com/robotology/yarp-device-xsensmt.git
@@ -206,7 +206,7 @@ repositories:
   tomlplusplus:
     type: git
     url: https://github.com/marzer/tomlplusplus.git
-    version: v3.4.0
+    version: v3.5.1
   proxsuite:
     type: git
     url: https://github.com/Simple-Robotics/proxsuite.git
