@@ -45,8 +45,8 @@ repositories:
     version: v3.2.0
   ergocub-software:
     type: git
-    url: https://github.com/icub-tech-iit/ergocub-software.git
-    version: v0.9.0
+    url: https://github.com/mesh-iit/ergocub-software.git
+    version: v0.10.0
   yarp-matlab-bindings:
     type: git
     url: https://github.com/robotology/yarp-matlab-bindings.git
