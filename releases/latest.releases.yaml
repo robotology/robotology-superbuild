@@ -206,7 +206,7 @@ repositories:
   tomlplusplus:
     type: git
     url: https://github.com/marzer/tomlplusplus.git
-    version: v3.5.1
+    version: v3.5.2
   proxsuite:
     type: git
     url: https://github.com/Simple-Robotics/proxsuite.git
